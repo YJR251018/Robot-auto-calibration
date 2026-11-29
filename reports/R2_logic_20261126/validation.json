@@ -1,0 +1,187 @@
+{
+  "result": "PASS",
+  "checks": {
+    "only_expected_existing_files_changed": true,
+    "no_existing_files_missing": true,
+    "source_backups_match": true,
+    "head_unchanged": true,
+    "index_unchanged": true,
+    "existing_deletions_preserved": true,
+    "links_valid": true,
+    "W1_W7_preserved": true,
+    "red_exposes_gap": true,
+    "targeted_pass": true,
+    "full_pass": true,
+    "replays_pass": true,
+    "fault_and_scope_probe_pass": true,
+    "budget_audit_pass": true,
+    "new_run_manifest_matches": true,
+    "independent_review_remains_pending": true,
+    "progress_evidence_exists": true
+  },
+  "protected_before_count": 16917,
+  "unchanged_count": 16913,
+  "changed": [
+    "src/handeye/active_experiments.py",
+    "src/handeye/active_sampling.py",
+    "plans/CONTINUE_WORK_NEXT.md",
+    "plans/progress.json"
+  ],
+  "missing": [],
+  "broken_links": [],
+  "tests": {
+    "red": {
+      "tests": 22,
+      "failed": 20,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 1
+    },
+    "green": {
+      "tests": 36,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 0
+    },
+    "full": {
+      "tests": 302,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 0
+    }
+  },
+  "replays": {
+    "W4_formal_replay": {
+      "result": "PASS",
+      "evaluation_trials": 720,
+      "replayed_successes": 624,
+      "replayed_trajectories": 120,
+      "replayed_attempts": 2830,
+      "note": "重放全部路径而非只重算末次估计；未增加独立样本数"
+    },
+    "W5_margin0_replay": {
+      "result": "PASS",
+      "evaluation_trials": 360,
+      "replayed_successes": 312,
+      "replayed_trajectories": 60,
+      "replayed_attempts": 1213,
+      "note": "重放全部路径而非只重算末次估计；未增加独立样本数"
+    },
+    "W5_margin48_replay": {
+      "result": "PASS",
+      "evaluation_trials": 360,
+      "replayed_successes": 312,
+      "replayed_trajectories": 60,
+      "replayed_attempts": 1209,
+      "note": "重放全部路径而非只重算末次估计；未增加独立样本数"
+    },
+    "W5_scene2_replay": {
+      "result": "PASS",
+      "evaluation_trials": 360,
+      "replayed_successes": 312,
+      "replayed_trajectories": 60,
+      "replayed_attempts": 1206,
+      "note": "重放全部路径而非只重算末次估计；未增加独立样本数"
+    },
+    "W5_pixel05_replay": {
+      "result": "PASS",
+      "evaluation_trials": 360,
+      "replayed_successes": 312,
+      "replayed_trajectories": 60,
+      "replayed_attempts": 1284,
+      "note": "重放全部路径而非只重算末次估计；未增加独立样本数"
+    },
+    "smoke_replay": {
+      "result": "PASS",
+      "evaluation_trials": 48,
+      "replayed_successes": 48,
+      "replayed_trajectories": 8,
+      "replayed_attempts": 211,
+      "note": "重放全部路径而非只重算末次估计；未增加独立样本数"
+    }
+  },
+  "fault_run": {
+    "log_lines": 9,
+    "actual_attempts": 8,
+    "planning_failures": 1,
+    "completed_previous_trials": 2,
+    "run_status": {
+      "status": "failed",
+      "planned": 4,
+      "completed": 2,
+      "failure_stage": "planning",
+      "current": {
+        "repeat": 1,
+        "strategy": "random",
+        "attempts_used": 8,
+        "next_attempt": 9,
+        "candidate_id": null,
+        "path_file": "paths/random_001.jsonl"
+      },
+      "message": "R2 evidence: planning failed on repeat 1 before acquisition 9"
+    }
+  },
+  "budget_audit": {
+    "result": "PASS",
+    "runs": [
+      {
+        "run": "W4_active_20261123",
+        "rows": 720,
+        "paths": 120,
+        "attempts": 2830,
+        "success": 624,
+        "failed": 96
+      },
+      {
+        "run": "W5_margin0_20261123",
+        "rows": 360,
+        "paths": 60,
+        "attempts": 1213,
+        "success": 312,
+        "failed": 48
+      },
+      {
+        "run": "W5_margin48_20261123",
+        "rows": 360,
+        "paths": 60,
+        "attempts": 1209,
+        "success": 312,
+        "failed": 48
+      },
+      {
+        "run": "W5_scene2_20261123",
+        "rows": 360,
+        "paths": 60,
+        "attempts": 1206,
+        "success": 312,
+        "failed": 48
+      },
+      {
+        "run": "W5_pixel05_20261123",
+        "rows": 360,
+        "paths": 60,
+        "attempts": 1284,
+        "success": 312,
+        "failed": 48
+      },
+      {
+        "run": "R2_active_smoke_20261126",
+        "rows": 48,
+        "paths": 8,
+        "attempts": 211,
+        "success": 48,
+        "failed": 0
+      }
+    ],
+    "note": "Standard-library parsing/counts/mean/sample-SD; no evaluate_path or active_summary imported. Replays are not independent samples."
+  },
+  "independent_review": "pending",
+  "no_commit_or_upload": true,
+  "source_sha256": {
+    "src/handeye/active_experiments.py": "e3c493e7993742516f9fe9876729f569642a237fbf372910e86fd266df4ff440",
+    "src/handeye/active_sampling.py": "7b2f8b3efb266404ba0ed4a57bb1b72338d72c4beda528284f35a54e124175e5"
+  },
+  "note": "Developer checks only; old experiment files and reviews preserved; R3 and formal scope approval remain pending."
+}

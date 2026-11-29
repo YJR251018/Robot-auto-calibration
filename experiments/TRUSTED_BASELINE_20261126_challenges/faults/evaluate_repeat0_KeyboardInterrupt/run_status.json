@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "planned": 4,
+  "completed": 0,
+  "failure_stage": "evaluate",
+  "current": {
+    "repeat": 0,
+    "strategy": "random"
+  },
+  "current_trial": {
+    "trial_id": "random_000_B12_PARK",
+    "repeat": 0,
+    "strategy": "random",
+    "budget": 12,
+    "method": "PARK"
+  },
+  "failed_trial": {
+    "trial_id": "random_000_B12_PARK",
+    "repeat": 0,
+    "strategy": "random",
+    "budget": 12,
+    "method": "PARK",
+    "stage": "evaluate",
+    "committed": false,
+    "error": {
+      "type": "KeyboardInterrupt",
+      "message": "challenge evaluate_repeat0_KeyboardInterrupt"
+    },
+    "rotation_error_deg": "",
+    "translation_error_mm": "",
+    "point_rmse_mm": "",
+    "point_max_mm": "",
+    "closure_rotation_rmse_deg": "",
+    "closure_translation_rmse_mm": ""
+  },
+  "post_commit_error": null,
+  "persistence_errors": [],
+  "message": "challenge evaluate_repeat0_KeyboardInterrupt"
+}

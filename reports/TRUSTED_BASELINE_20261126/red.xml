@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="5" skipped="0" tests="7" time="31.873" timestamp="2026-11-26T13:45:50.597834+08:00" hostname="Legion-Y7000p"><testcase classname="tests.test_active_verification" name="test_each_counter_is_checked[planned]" time="6.110"><failure message="Failed: DID NOT RAISE ValueError">tmp_path = WindowsPath('D:/Research/Robot-auto-calibration/.venv/trusted_red/test_each_counter_is_checked_p0')
+field = 'planned'
+
+    @pytest.mark.parametrize('field',['planned','success','trajectories'])
+    def test_each_counter_is_checked(tmp_path,field):
+        folder=tmp_path/'run'
+        shutil.copytree(ROOT/'experiments/W4_active_smoke_20261123',folder)
+        status=json.loads((folder/'run_status.json').read_text(encoding='utf-8'))
+        status[field]=999999
+        write_json(folder/'run_status.json',status)
+        write_json(folder/'artifact_hashes.json',{p.relative_to(folder).as_posix():digest(p)
+            for p in folder.rglob('*') if p.is_file() and p.name!='artifact_hashes.json'})
+&gt;       with pytest.raises(ValueError,match='计数'):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_active_verification.py:21: Failed</failure></testcase><testcase classname="tests.test_active_verification" name="test_each_counter_is_checked[success]" time="7.187"><failure message="Failed: DID NOT RAISE ValueError">tmp_path = WindowsPath('D:/Research/Robot-auto-calibration/.venv/trusted_red/test_each_counter_is_checked_s0')
+field = 'success'
+
+    @pytest.mark.parametrize('field',['planned','success','trajectories'])
+    def test_each_counter_is_checked(tmp_path,field):
+        folder=tmp_path/'run'
+        shutil.copytree(ROOT/'experiments/W4_active_smoke_20261123',folder)
+        status=json.loads((folder/'run_status.json').read_text(encoding='utf-8'))
+        status[field]=999999
+        write_json(folder/'run_status.json',status)
+        write_json(folder/'artifact_hashes.json',{p.relative_to(folder).as_posix():digest(p)
+            for p in folder.rglob('*') if p.is_file() and p.name!='artifact_hashes.json'})
+&gt;       with pytest.raises(ValueError,match='计数'):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_active_verification.py:21: Failed</failure></testcase><testcase classname="tests.test_active_verification" name="test_each_counter_is_checked[trajectories]" time="5.942"><failure message="Failed: DID NOT RAISE ValueError">tmp_path = WindowsPath('D:/Research/Robot-auto-calibration/.venv/trusted_red/test_each_counter_is_checked_t0')
+field = 'trajectories'
+
+    @pytest.mark.parametrize('field',['planned','success','trajectories'])
+    def test_each_counter_is_checked(tmp_path,field):
+        folder=tmp_path/'run'
+        shutil.copytree(ROOT/'experiments/W4_active_smoke_20261123',folder)
+        status=json.loads((folder/'run_status.json').read_text(encoding='utf-8'))
+        status[field]=999999
+        write_json(folder/'run_status.json',status)
+        write_json(folder/'artifact_hashes.json',{p.relative_to(folder).as_posix():digest(p)
+            for p in folder.rglob('*') if p.is_file() and p.name!='artifact_hashes.json'})
+&gt;       with pytest.raises(ValueError,match='计数'):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_active_verification.py:21: Failed</failure></testcase><testcase classname="tests.test_active_verification" name="test_coordinated_wrong_counters_are_rejected" time="5.810" /><testcase classname="tests.test_active_verification" name="test_valid_legacy_control" time="5.818" /><testcase classname="tests.test_active_persistence" name="test_evaluation_error_keeps_committed_rows[1]" time="0.146"><failure message="FileNotFoundError: [Errno 2] No such file or directory: 'D:\\Research\\Robot-auto-calibration\\.venv\\trusted_red\\test_evaluation_error_keeps_co0\\run\\failed_trial.json'">tmp_path = WindowsPath('D:/Research/Robot-auto-calibration/.venv/trusted_red/test_evaluation_error_keeps_co0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000029251851CA0&gt;
+call = 1
+
+    @pytest.mark.parametrize('call',[1,2])
+    def test_evaluation_error_keeps_committed_rows(tmp_path,monkeypatch,call):
+        original=active.trial_metrics; calls=0
+        def fail(*args,**kwargs):
+            nonlocal calls
+            calls+=1
+            if calls==call: raise ValueError('injected evaluation failure')
+            return original(*args,**kwargs)
+        monkeypatch.setattr(active,'trial_metrics',fail)
+        folder=tmp_path/'run'
+        with pytest.raises(ValueError,match='injected evaluation failure'):
+            active.run_active(small(),folder)
+        rows=[]
+        if (folder/'trials.csv').exists():
+            with (folder/'trials.csv').open(encoding='utf-8',newline='') as f: rows=list(csv.DictReader(f))
+        assert len(rows)==call-1
+        status=json.loads((folder/'run_status.json').read_text(encoding='utf-8'))
+        assert status['status']=='failed' and status['completed']==call-1
+&gt;       record=json.loads((folder/'failed_trial.json').read_text(encoding='utf-8'))
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_active_persistence.py:29: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+D:\Program Files\Python3.12\Lib\pathlib.py:1028: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('D:/Research/Robot-auto-calibration/.venv/trusted_red/test_evaluation_error_keeps_co0/run/failed_trial.json')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+&gt;       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: 'D:\\Research\\Robot-auto-calibration\\.venv\\trusted_red\\test_evaluation_error_keeps_co0\\run\\failed_trial.json'
+
+D:\Program Files\Python3.12\Lib\pathlib.py:1014: FileNotFoundError</failure></testcase><testcase classname="tests.test_active_persistence" name="test_evaluation_error_keeps_committed_rows[2]" time="0.159"><failure message="assert 0 == (2 - 1)&#10; +  where 0 = len([])">tmp_path = WindowsPath('D:/Research/Robot-auto-calibration/.venv/trusted_red/test_evaluation_error_keeps_co1')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000029251802CF0&gt;
+call = 2
+
+    @pytest.mark.parametrize('call',[1,2])
+    def test_evaluation_error_keeps_committed_rows(tmp_path,monkeypatch,call):
+        original=active.trial_metrics; calls=0
+        def fail(*args,**kwargs):
+            nonlocal calls
+            calls+=1
+            if calls==call: raise ValueError('injected evaluation failure')
+            return original(*args,**kwargs)
+        monkeypatch.setattr(active,'trial_metrics',fail)
+        folder=tmp_path/'run'
+        with pytest.raises(ValueError,match='injected evaluation failure'):
+            active.run_active(small(),folder)
+        rows=[]
+        if (folder/'trials.csv').exists():
+            with (folder/'trials.csv').open(encoding='utf-8',newline='') as f: rows=list(csv.DictReader(f))
+&gt;       assert len(rows)==call-1
+E       assert 0 == (2 - 1)
+E        +  where 0 = len([])
+
+tests\test_active_persistence.py:26: AssertionError</failure></testcase></testsuite></testsuites>

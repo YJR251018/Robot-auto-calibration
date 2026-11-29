@@ -1,0 +1,122 @@
+[
+  {
+    "trial_id": "sigma0_000_PARK",
+    "sigma": 0.0,
+    "repeat": 0,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_000_TSAI",
+    "sigma": 0.0,
+    "repeat": 0,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_001_PARK",
+    "sigma": 0.0,
+    "repeat": 1,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_001_TSAI",
+    "sigma": 0.0,
+    "repeat": 1,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_000_PARK",
+    "sigma": 0.1,
+    "repeat": 0,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_000_TSAI",
+    "sigma": 0.1,
+    "repeat": 0,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_001_PARK",
+    "sigma": 0.1,
+    "repeat": 1,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_001_TSAI",
+    "sigma": 0.1,
+    "repeat": 1,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_000_PARK",
+    "sigma": 0.3,
+    "repeat": 0,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_000_TSAI",
+    "sigma": 0.3,
+    "repeat": 0,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_001_PARK",
+    "sigma": 0.3,
+    "repeat": 1,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_001_TSAI",
+    "sigma": 0.3,
+    "repeat": 1,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_000_PARK",
+    "sigma": 0.5,
+    "repeat": 0,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_000_TSAI",
+    "sigma": 0.5,
+    "repeat": 0,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_001_PARK",
+    "sigma": 0.5,
+    "repeat": 1,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_001_TSAI",
+    "sigma": 0.5,
+    "repeat": 1,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_000_PARK",
+    "sigma": 1.0,
+    "repeat": 0,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_000_TSAI",
+    "sigma": 1.0,
+    "repeat": 0,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_001_PARK",
+    "sigma": 1.0,
+    "repeat": 1,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_001_TSAI",
+    "sigma": 1.0,
+    "repeat": 1,
+    "method": "TSAI"
+  }
+]

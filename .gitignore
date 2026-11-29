@@ -25,3 +25,7 @@ __pycache__/
 # Credentials are local only
 .env
 .env.*
+
+# Task drafts and user-authored input stay local; scientific reports remain versioned.
+/_drafts/
+/# 任务：生成机器人自动手眼标定项目的系统学习手册与每周科研汇报.md

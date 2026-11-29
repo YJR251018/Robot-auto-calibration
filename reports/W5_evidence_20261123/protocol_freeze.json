@@ -1,0 +1,23 @@
+{
+  "margin0": {
+    "config_sha256": "219b504507f0b9fc0f9e345811ca06b3143178e1563f37972c40be3f98daa6ca",
+    "planned_evaluations": 360,
+    "trajectories": 60
+  },
+  "margin48": {
+    "config_sha256": "a9c53f01997a94d15b9f842c21fcc13fe1b942be786be34152088751d56673fa",
+    "planned_evaluations": 360,
+    "trajectories": 60
+  },
+  "scene2": {
+    "config_sha256": "20ef8e463aa2ad1da99640f82ec0e7e20cc729a047c215f493e9501e15925feb",
+    "planned_evaluations": 360,
+    "trajectories": 60
+  },
+  "pixel05": {
+    "config_sha256": "cfb9bdba8ded596df2d41b6b0836d6b990dd3b480cfc74736b7bf049da744afe",
+    "planned_evaluations": 360,
+    "trajectories": 60,
+    "added_before_all_W5_runs": true
+  }
+}

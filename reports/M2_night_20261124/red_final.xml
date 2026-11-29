@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="17" skipped="0" tests="23" time="17.580" timestamp="2026-11-24T22:10:53.649277+08:00" hostname="Legion-Y7000p"><testcase classname="tests.test_pixel_verification" name="test_real_pnp_rejections_replay" time="1.491" /><testcase classname="tests.test_pixel_verification" name="test_fabricated_solver_rejection_is_rejected[0.0]" time="0.343"><failure message="Failed: DID NOT RAISE ValueError">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_fabricated_solver_rejecti0/run')
+sigma = '0.0'
+
+    @pytest.mark.parametrize('sigma', ['0.0', '0.3'])
+    def test_fabricated_solver_rejection_is_rejected(run_copy, sigma):
+        rows = rows_of(run_copy)
+        row = next(row for row in rows if row['sigma'] == sigma)
+        row.update(status='error', failure_stage='solve',
+                   message='CalibrationError: fabricated rejection', estimate_file='')
+        row.update({metric: '' for metric in METRICS})
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError, match='状态|无噪声'):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:83: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_fabricated_solver_rejection_is_rejected[0.3]" time="0.508"><failure message="Failed: DID NOT RAISE ValueError">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_fabricated_solver_rejecti1/run')
+sigma = '0.3'
+
+    @pytest.mark.parametrize('sigma', ['0.0', '0.3'])
+    def test_fabricated_solver_rejection_is_rejected(run_copy, sigma):
+        rows = rows_of(run_copy)
+        row = next(row for row in rows if row['sigma'] == sigma)
+        row.update(status='error', failure_stage='solve',
+                   message='CalibrationError: fabricated rejection', estimate_file='')
+        row.update({metric: '' for metric in METRICS})
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError, match='状态|无噪声'):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:83: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_failed_trial_contract_is_checked[status-unknown]" time="0.673"><failure message="Failed: DID NOT RAISE ValueError">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_failed_trial_contract_is_0/run')
+field = 'status', value = 'unknown'
+
+    @pytest.mark.parametrize('field,value', [
+        ('status', 'unknown'), ('failure_stage', 'solve'),
+        ('estimate_file', 'estimates/nonexistent.json'), ('message', 'fake reason')])
+    def test_failed_trial_contract_is_checked(run_copy, field, value):
+        rows = rows_of(run_copy)
+        row = next(row for row in rows if row['status'] == 'error')
+        row[field] = value
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:95: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_failed_trial_contract_is_checked[failure_stage-solve]" time="0.722"><failure message="Failed: DID NOT RAISE ValueError">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_failed_trial_contract_is_1/run')
+field = 'failure_stage', value = 'solve'
+
+    @pytest.mark.parametrize('field,value', [
+        ('status', 'unknown'), ('failure_stage', 'solve'),
+        ('estimate_file', 'estimates/nonexistent.json'), ('message', 'fake reason')])
+    def test_failed_trial_contract_is_checked(run_copy, field, value):
+        rows = rows_of(run_copy)
+        row = next(row for row in rows if row['status'] == 'error')
+        row[field] = value
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:95: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_failed_trial_contract_is_checked[estimate_file-estimates/nonexistent.json]" time="0.656"><failure message="Failed: DID NOT RAISE ValueError">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_failed_trial_contract_is_2/run')
+field = 'estimate_file', value = 'estimates/nonexistent.json'
+
+    @pytest.mark.parametrize('field,value', [
+        ('status', 'unknown'), ('failure_stage', 'solve'),
+        ('estimate_file', 'estimates/nonexistent.json'), ('message', 'fake reason')])
+    def test_failed_trial_contract_is_checked(run_copy, field, value):
+        rows = rows_of(run_copy)
+        row = next(row for row in rows if row['status'] == 'error')
+        row[field] = value
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:95: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_failed_trial_contract_is_checked[message-fake reason]" time="0.715"><failure message="Failed: DID NOT RAISE ValueError">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_failed_trial_contract_is_3/run')
+field = 'message', value = 'fake reason'
+
+    @pytest.mark.parametrize('field,value', [
+        ('status', 'unknown'), ('failure_stage', 'solve'),
+        ('estimate_file', 'estimates/nonexistent.json'), ('message', 'fake reason')])
+    def test_failed_trial_contract_is_checked(run_copy, field, value):
+        rows = rows_of(run_copy)
+        row = next(row for row in rows if row['status'] == 'error')
+        row[field] = value
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:95: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_failed_trial_cannot_be_relabelled_success" time="0.638"><failure message="AssertionError: Regex pattern did not match.&#10;  Expected regex: '状态'&#10;  Actual message: 'transform 不得包含 NaN 或无穷大'">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_failed_trial_cannot_be_re0/run')
+
+    def test_failed_trial_cannot_be_relabelled_success(run_copy):
+        rows = rows_of(run_copy)
+        row = next(row for row in rows if row['status'] == 'error')
+        row.update(status='ok', failure_stage='', message='',
+                   estimate_file='estimates/nonexistent.json')
+        row.update({metric: '0.1' for metric in METRICS})
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError, match='状态'):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: '状态'
+E         Actual message: 'transform 不得包含 NaN 或无穷大'
+
+tests\test_pixel_verification.py:106: AssertionError</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_trial_is_bound_to_config_plan[sigma-0.3]" time="0.367" /><testcase classname="tests.test_pixel_verification" name="test_trial_is_bound_to_config_plan[method-TSAI]" time="0.621"><failure message="Failed: DID NOT RAISE ValueError">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_trial_is_bound_to_config_1/run')
+field = 'method', value = 'TSAI'
+
+    @pytest.mark.parametrize('field,value', [
+        ('sigma', '0.3'), ('method', 'TSAI'), ('repeat', '1'),
+        ('condition', 'sigma0.3'), ('strategy', 'other'), ('n_samples', '7'),
+        ('frame_file', 'frames/sigma0.3_000.json')])
+    def test_trial_is_bound_to_config_plan(run_copy, field, value):
+        rows = rows_of(run_copy)
+        rows[0][field] = value
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:118: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_trial_is_bound_to_config_plan[repeat-1]" time="0.450" /><testcase classname="tests.test_pixel_verification" name="test_trial_is_bound_to_config_plan[condition-sigma0.3]" time="0.572"><failure message="Failed: DID NOT RAISE ValueError">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_trial_is_bound_to_config_3/run')
+field = 'condition', value = 'sigma0.3'
+
+    @pytest.mark.parametrize('field,value', [
+        ('sigma', '0.3'), ('method', 'TSAI'), ('repeat', '1'),
+        ('condition', 'sigma0.3'), ('strategy', 'other'), ('n_samples', '7'),
+        ('frame_file', 'frames/sigma0.3_000.json')])
+    def test_trial_is_bound_to_config_plan(run_copy, field, value):
+        rows = rows_of(run_copy)
+        rows[0][field] = value
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:118: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_trial_is_bound_to_config_plan[strategy-other]" time="0.757"><failure message="Failed: DID NOT RAISE ValueError">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_trial_is_bound_to_config_4/run')
+field = 'strategy', value = 'other'
+
+    @pytest.mark.parametrize('field,value', [
+        ('sigma', '0.3'), ('method', 'TSAI'), ('repeat', '1'),
+        ('condition', 'sigma0.3'), ('strategy', 'other'), ('n_samples', '7'),
+        ('frame_file', 'frames/sigma0.3_000.json')])
+    def test_trial_is_bound_to_config_plan(run_copy, field, value):
+        rows = rows_of(run_copy)
+        rows[0][field] = value
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:118: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_trial_is_bound_to_config_plan[n_samples-7]" time="0.706"><failure message="Failed: DID NOT RAISE ValueError">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_trial_is_bound_to_config_5/run')
+field = 'n_samples', value = '7'
+
+    @pytest.mark.parametrize('field,value', [
+        ('sigma', '0.3'), ('method', 'TSAI'), ('repeat', '1'),
+        ('condition', 'sigma0.3'), ('strategy', 'other'), ('n_samples', '7'),
+        ('frame_file', 'frames/sigma0.3_000.json')])
+    def test_trial_is_bound_to_config_plan(run_copy, field, value):
+        rows = rows_of(run_copy)
+        rows[0][field] = value
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:118: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_trial_is_bound_to_config_plan[frame_file-frames/sigma0.3_000.json]" time="0.477" /><testcase classname="tests.test_pixel_verification" name="test_jointly_truncated_plan_and_csv_are_rejected" time="0.608"><failure message="AssertionError: Regex pattern did not match.&#10;  Expected regex: '计划'&#10;  Actual message: '帧计数不同'">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_jointly_truncated_plan_an0/run')
+
+    def test_jointly_truncated_plan_and_csv_are_rejected(run_copy):
+        rows = rows_of(run_copy)[:-1]
+        write_json(run_copy / 'trial_plan.json', read(run_copy, 'trial_plan.json')[:-1])
+        status = read(run_copy, 'run_status.json')
+        status.update(completed=len(rows), planned=len(rows))
+        write_json(run_copy / 'run_status.json', status)
+        save_rows(run_copy, rows)
+&gt;       with pytest.raises(ValueError, match='计划'):
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: '计划'
+E         Actual message: '帧计数不同'
+
+tests\test_pixel_verification.py:129: AssertionError</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_baseline_claim_does_not_bypass_geometric_gate" time="0.383"><failure message="Failed: DID NOT RAISE ValueError">saved_run = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/pixel_verification0/run')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001FBF4213DA0&gt;
+
+    def test_baseline_claim_does_not_bypass_geometric_gate(saved_run, monkeypatch):
+        original = verification.pose_error
+        def wrong_pose(*args):
+            error = original(*args)
+            # 帧日志仍使用原误差；只有关卡所用弧度/米被故障注入。
+            from types import SimpleNamespace
+            return SimpleNamespace(rotation_deg=error.rotation_deg,
+                                   translation_mm=error.translation_mm,
+                                   rotation_rad=2e-6, translation_m=0.)
+        monkeypatch.setattr(verification, 'pose_error', wrong_pose)
+&gt;       with pytest.raises(ValueError, match='无噪声PnP'):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:143: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_baseline_handeye_gate_is_recomputed" time="0.142"><failure message="AssertionError: &#10;Not equal to tolerance rtol=0, atol=1e-10&#10;&#10;Mismatched elements: 1 / 1 (100%)&#10;Max absolute difference among violations: 0.002&#10;Max relative difference among violations: 1.&#10; ACTUAL: array(4.422014e-13)&#10; DESIRED: array(0.002)">saved_run = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/pixel_verification0/run')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001FBF41F6BA0&gt;
+
+    def test_baseline_handeye_gate_is_recomputed(saved_run, monkeypatch):
+        original = verification.trial_metrics
+        def wrong_metrics(*args):
+            metrics, held = original(*args)
+            metrics['translation_error_mm'] = .002
+            return metrics, held
+        monkeypatch.setattr(verification, 'trial_metrics', wrong_metrics)
+        with pytest.raises(ValueError, match='无噪声手眼'):
+&gt;           verification.verify_pixels(saved_run)
+
+tests\test_pixel_verification.py:155: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+folder = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/pixel_verification0/run')
+
+    def verify_pixels(folder):
+        folder=Path(folder).resolve()
+        def read(name): return json.loads((folder/name).read_text(encoding='utf-8'))
+        status=read('run_status.json')
+        if status['status']!='complete' or not status['baseline_passed']: raise ValueError('W3运行未完成')
+        hashes=read('artifact_hashes.json')
+        if set(hashes)!={p.relative_to(folder).as_posix() for p in folder.rglob('*') if p.is_file()}-{'artifact_hashes.json'}: raise ValueError('产物清单不同')
+        for name,h in hashes.items():
+            p=(folder/name).resolve()
+            if not p.is_relative_to(folder) or digest(p)!=h: raise ValueError('产物哈希不同')
+        config=PixelConfig.from_dict(read('config.json'))
+        with (folder/'trials.csv').open(encoding='utf-8',newline='') as f: rows=list(csv.DictReader(f))
+        plan=read('trial_plan.json')
+        if [r['trial_id'] for r in rows]!=[p['trial_id'] for p in plan] or len(set(r['trial_id'] for r in rows))!=len(rows): raise ValueError('试次缺失/重复')
+        cache={}; raw_sets={}; replayed=0
+        for r in range(config.repeats):
+            with np.load(folder/f'raw/repeat_{r:03d}.npz',allow_pickle=False) as a: raw_sets[r]={k:a[k] for k in a.files}
+        for row in rows:
+            r=int(row['repeat']); sigma=float(row['sigma']); raw=raw_sets[r]; key=(sigma,r)
+            if key not in cache:
+                q,frames=pnp_observations(raw,raw['ids'],sigma,config.camera,config.policy)
+                for obs,frame in zip(q,frames):
+                    frame.update(rotation_error_deg=None,translation_error_mm=None)
+                    if frame['status']=='ok':
+                        error=pose_error(obs,raw['q_true'][frame['candidate_id']]); frame.update(rotation_error_deg=error.rotation_deg,translation_error_mm=error.translation_mm)
+                if frames!=read(row['frame_file']): raise ValueError('PnP帧重放不同')
+                cache[key]=(q,frames)
+            q,frames=cache[key]
+            if row['status']=='ok':
+                estimate=calibrate_hand_eye(raw['g'][raw['ids']],q,method=row['method'])
+                saved=read(row['estimate_file']); np.testing.assert_allclose(estimate,saved['t_g_c'],rtol=0,atol=1e-12)
+                metrics,held=trial_metrics(estimate,raw)
+&gt;               for metric in METRICS: np.testing.assert_allclose(float(row[metric]),metrics[metric],rtol=0,atol=1e-10)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               AssertionError: 
+E               Not equal to tolerance rtol=0, atol=1e-10
+E               
+E               Mismatched elements: 1 / 1 (100%)
+E               Max absolute difference among violations: 0.002
+E               Max relative difference among violations: 1.
+E                ACTUAL: array(4.422014e-13)
+E                DESIRED: array(0.002)
+
+reports\M2_night_20261124\pixel_verification.py.before:43: AssertionError</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_baseline_gate_artifact_is_checked" time="0.765"><failure message="Failed: DID NOT RAISE ValueError">run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_baseline_gate_artifact_is0/run')
+
+    def test_baseline_gate_artifact_is_checked(run_copy):
+        write_json(run_copy / 'baseline_gate.json', {'passed': False, 'trials': 2})
+        refresh(run_copy)
+&gt;       with pytest.raises(ValueError, match='关卡'):
+E       Failed: DID NOT RAISE ValueError
+
+tests\test_pixel_verification.py:161: Failed</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_expected_solver_rejection_is_replayed[CalibrationError]" time="2.680"><failure message="handeye.calibration.CalibrationError: deterministic rejection">tmp_path = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_expected_solver_rejection0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001FBF3D7EED0&gt;
+exception = &lt;class 'handeye.calibration.CalibrationError'&gt;
+
+    @pytest.mark.parametrize('exception', [CalibrationError, ValueError])
+    def test_expected_solver_rejection_is_replayed(tmp_path, monkeypatch, exception):
+        original = pixel.calibrate_hand_eye
+        calls = []
+        def reject_third(*args, **kwargs):
+            calls.append(1)
+            if len(calls) == 3:
+                raise exception('deterministic rejection')
+            return original(*args, **kwargs)
+        monkeypatch.setattr(pixel, 'calibrate_hand_eye', reject_third)
+        monkeypatch.setattr(verification, 'calibrate_hand_eye', reject_third)
+        folder = tmp_path / 'solver_failure'
+        status = pixel.run_pixels(config(), folder)
+        assert status['failed'] == 3
+        calls.clear()
+&gt;       result = verification.verify_pixels(folder)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_pixel_verification.py:180: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+reports\M2_night_20261124\pixel_verification.py.before:40: in verify_pixels
+    estimate=calibrate_hand_eye(raw['g'][raw['ids']],q,method=row['method'])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+args = (array([[[ 0.93481505,  0.31747538, -0.15915462,  0.72368808],
+        [-0.277694  ,  0.93281257,  0.2296666 ,  0.1539...1,
+          7.75527928e-01],
+        [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+          1.00000000e+00]]]))
+kwargs = {'method': 'PARK'}
+
+    def reject_third(*args, **kwargs):
+        calls.append(1)
+        if len(calls) == 3:
+&gt;           raise exception('deterministic rejection')
+E           handeye.calibration.CalibrationError: deterministic rejection
+
+tests\test_pixel_verification.py:172: CalibrationError</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_expected_solver_rejection_is_replayed[ValueError]" time="2.605"><failure message="ValueError: deterministic rejection">tmp_path = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_red_final_20261124/test_expected_solver_rejection1')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001FBF4295220&gt;
+exception = &lt;class 'ValueError'&gt;
+
+    @pytest.mark.parametrize('exception', [CalibrationError, ValueError])
+    def test_expected_solver_rejection_is_replayed(tmp_path, monkeypatch, exception):
+        original = pixel.calibrate_hand_eye
+        calls = []
+        def reject_third(*args, **kwargs):
+            calls.append(1)
+            if len(calls) == 3:
+                raise exception('deterministic rejection')
+            return original(*args, **kwargs)
+        monkeypatch.setattr(pixel, 'calibrate_hand_eye', reject_third)
+        monkeypatch.setattr(verification, 'calibrate_hand_eye', reject_third)
+        folder = tmp_path / 'solver_failure'
+        status = pixel.run_pixels(config(), folder)
+        assert status['failed'] == 3
+        calls.clear()
+&gt;       result = verification.verify_pixels(folder)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_pixel_verification.py:180: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+reports\M2_night_20261124\pixel_verification.py.before:40: in verify_pixels
+    estimate=calibrate_hand_eye(raw['g'][raw['ids']],q,method=row['method'])
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+args = (array([[[ 0.93481505,  0.31747538, -0.15915462,  0.72368808],
+        [-0.277694  ,  0.93281257,  0.2296666 ,  0.1539...1,
+          7.75527928e-01],
+        [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+          1.00000000e+00]]]))
+kwargs = {'method': 'PARK'}
+
+    def reject_third(*args, **kwargs):
+        calls.append(1)
+        if len(calls) == 3:
+&gt;           raise exception('deterministic rejection')
+E           ValueError: deterministic rejection
+
+tests\test_pixel_verification.py:172: ValueError</failure></testcase><testcase classname="tests.test_pixel_verification" name="test_unexpected_solver_error_is_not_treated_as_rejection" time="0.114" /><testcase classname="tests.test_pixel_verification" name="test_evaluation_valueerror_is_not_a_solver_rejection" time="0.133" /></testsuite></testsuites>

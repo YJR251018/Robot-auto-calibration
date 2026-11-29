@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "frozen_files": 7610,
+  "missing": [],
+  "mismatches": [],
+  "runtime_logs_excluded": [
+    "reports/TRUSTED_BASELINE_20261126/finalize_final.txt",
+    "reports/TRUSTED_BASELINE_20261126/finalize_initial.exitcode.txt",
+    "reports/TRUSTED_BASELINE_20261126/finalize_initial.txt"
+  ],
+  "policy": "Finalization stdout/exit files and manifest itself are not recursive checksum targets; original files were not refreshed.",
+  "all_eight_stages": "done",
+  "algorithm_source_matches_snapshot": true
+}

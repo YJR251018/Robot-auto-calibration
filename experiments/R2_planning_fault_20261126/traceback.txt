@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_experiments.py", line 157, in run_active
+    path=active_path(raw,config,strategy,repeat,on_event=persist)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_experiments.py", line 65, in active_path
+    return run_active_path(raw['g'],lambda candidate:measurement(raw,candidate,config),strategy=strategy,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_sampling.py", line 63, in run_active_path
+    candidate,scores,decision=choose_next(g,remaining,accepted,strategy=strategy,seed=seed,camera=camera,x_est=x_est,y_est=y_est)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\reports\R2_logic_20261126\run_fault_probe.py", line 20, in inject
+    raise RuntimeError('R2 evidence: planning failed on repeat 1 before acquisition 9')
+RuntimeError: R2 evidence: planning failed on repeat 1 before acquisition 9

@@ -1,0 +1,22 @@
+{
+  "A_success_mislabelled_as_solve_error": {
+    "tampered_trial": "sigma1_000_PARK",
+    "rejected": true,
+    "reason": "sigma1_000_PARK: 重放状态/失败阶段/原因不同"
+  },
+  "B_pnp_failure_mislabelled_as_ok": {
+    "tampered_trial": "sigma0.5_013_PARK",
+    "rejected": true,
+    "reason": "sigma0.5_013_PARK: 重放状态/失败阶段/原因不同"
+  },
+  "C_pnp_stage_mislabelled_as_solve": {
+    "tampered_trial": "sigma0.5_013_PARK",
+    "rejected": true,
+    "reason": "sigma0.5_013_PARK: 重放状态/失败阶段/原因不同"
+  },
+  "D_sigma_label_swapped": {
+    "tampered_trial": "sigma0.5_000_PARK",
+    "rejected": true,
+    "reason": "sigma0.5_000_PARK: 试次字段与计划不同"
+  }
+}

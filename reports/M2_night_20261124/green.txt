@@ -1,0 +1,42 @@
+.......F.....................                                            [100%]
+================================== FAILURES ===================================
+_______________ test_failed_trial_cannot_be_relabelled_success ________________
+
+run_copy = WindowsPath('D:/Research/Robot-auto-calibration/.venv/M2_night_green_20261124/test_failed_trial_cannot_be_re0/run')
+
+    def test_failed_trial_cannot_be_relabelled_success(run_copy):
+        rows = rows_of(run_copy)
+        row = next(row for row in rows if row['status'] == 'error')
+        row.update(status='ok', failure_stage='', message='',
+                   estimate_file='estimates/nonexistent.json')
+>       save_rows(run_copy, rows)
+
+tests\test_pixel_verification.py:104: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_pixel_verification.py:57: in save_rows
+    summary = summarize(rows)
+              ^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+rows = [{'trial_id': 'sigma0_000_PARK', 'sigma': '0.0', 'repeat': '0', 'method': 'PARK', ...}, {'trial_id': 'sigma0_001_PARK'...: '0', 'method': 'PARK', ...}, {'trial_id': 'sigma10_001_PARK', 'sigma': '10.0', 'repeat': '1', 'method': 'PARK', ...}]
+
+    def summarize(rows):
+        groups = {}
+        for row in rows:
+            key = (row['condition'], row['strategy'], row['method'], int(row['n_samples']))
+            groups.setdefault(key, []).append(row)
+        result = []
+        for (condition, strategy, method, n), members in groups.items():
+            ok = [r for r in members if r['status'] == 'ok']
+            item = dict(condition=condition, strategy=strategy, method=method, n_samples=n,
+                        total=len(members), success=len(ok), failed=len(members)-len(ok),
+                        failure_rate=(len(members)-len(ok))/len(members))
+            for metric in METRICS:
+>               values = np.asarray([float(r[metric]) for r in ok])
+                                     ^^^^^^^^^^^^^^^^
+E               ValueError: could not convert string to float: ''
+
+src\handeye\m2_experiments.py:202: ValueError
+=========================== short test summary info ===========================
+FAILED tests/test_pixel_verification.py::test_failed_trial_cannot_be_relabelled_success
+1 failed, 28 passed in 20.27s

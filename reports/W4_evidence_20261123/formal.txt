@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "planned": 720,
+  "completed": 720,
+  "success": 624,
+  "failed": 96,
+  "trajectories": 120
+}

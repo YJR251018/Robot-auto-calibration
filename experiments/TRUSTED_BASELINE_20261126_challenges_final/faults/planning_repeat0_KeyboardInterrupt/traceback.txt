@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_experiments.py", line 170, in run_active
+    path=active_path(raw,config,strategy,repeat,on_event=persist)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_experiments.py", line 66, in active_path
+    return run_active_path(raw['g'],lambda candidate:measurement(raw,candidate,config),strategy=strategy,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_sampling.py", line 63, in run_active_path
+    candidate,scores,decision=choose_next(g,remaining,accepted,strategy=strategy,seed=seed,camera=camera,x_est=x_est,y_est=y_est)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\scripts\run_validation_suite.py", line 49, in inject
+    raise exception(f'challenge {stage}/{position}/{exception_name}')
+KeyboardInterrupt: challenge planning/0/KeyboardInterrupt

@@ -1,0 +1,106 @@
+[
+  {
+    "command": [
+      "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+      "-W",
+      "error",
+      "scripts/run_active.py",
+      "--config",
+      "configs/w5_margin0.json",
+      "--output",
+      "experiments/W5_margin0_20261123"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+      "-W",
+      "error",
+      "scripts/verify_active.py",
+      "--run",
+      "experiments/W5_margin0_20261123",
+      "--report",
+      "reports/W5_evidence_20261123/margin0_verification.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+      "-W",
+      "error",
+      "scripts/run_active.py",
+      "--config",
+      "configs/w5_margin48.json",
+      "--output",
+      "experiments/W5_margin48_20261123"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+      "-W",
+      "error",
+      "scripts/verify_active.py",
+      "--run",
+      "experiments/W5_margin48_20261123",
+      "--report",
+      "reports/W5_evidence_20261123/margin48_verification.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+      "-W",
+      "error",
+      "scripts/run_active.py",
+      "--config",
+      "configs/w5_scene2.json",
+      "--output",
+      "experiments/W5_scene2_20261123"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+      "-W",
+      "error",
+      "scripts/verify_active.py",
+      "--run",
+      "experiments/W5_scene2_20261123",
+      "--report",
+      "reports/W5_evidence_20261123/scene2_verification.json"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+      "-W",
+      "error",
+      "scripts/run_active.py",
+      "--config",
+      "configs/w5_pixel05.json",
+      "--output",
+      "experiments/W5_pixel05_20261123"
+    ],
+    "exit_code": 0
+  },
+  {
+    "command": [
+      "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+      "-W",
+      "error",
+      "scripts/verify_active.py",
+      "--run",
+      "experiments/W5_pixel05_20261123",
+      "--report",
+      "reports/W5_evidence_20261123/pixel05_verification.json"
+    ],
+    "exit_code": 0
+  }
+]

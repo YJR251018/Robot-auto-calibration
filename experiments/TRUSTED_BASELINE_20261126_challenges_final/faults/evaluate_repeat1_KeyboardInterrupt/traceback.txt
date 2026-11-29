@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_experiments.py", line 188, in run_active
+    evaluate_path(raw,path,config,strategy,repeat,on_trial_start=start_trial,
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_experiments.py", line 101, in evaluate_path
+    metrics,held=trial_metrics(estimate,raw)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\scripts\run_validation_suite.py", line 49, in inject
+    raise exception(f'challenge {stage}/{position}/{exception_name}')
+KeyboardInterrupt: challenge evaluate/1/KeyboardInterrupt

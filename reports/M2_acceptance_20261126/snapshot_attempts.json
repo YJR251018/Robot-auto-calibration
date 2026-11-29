@@ -1,0 +1,8 @@
+{
+  "initial_attempts": [
+    {"method": "hash every existing project file", "outcome": "operator interrupted before snapshot or tests completed", "returncode": 1},
+    {"method": "same full-file hash scan without redundant directory resolve", "outcome": "operator interrupted before snapshot or tests completed", "returncode": 1}
+  ],
+  "final_policy": "All old files: size and mtime_ns; non-experiment files and experiment config/status/hash manifests: SHA256. W3 replay separately verifies every artifact byte hash. This is not a new full byte audit of all W4/W5 payloads.",
+  "reason": "Bound the acceptance-only snapshot work; preserve interrupted attempts rather than treating them as passed checks. No test outcomes existed in either interrupted attempt."
+}

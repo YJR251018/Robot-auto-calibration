@@ -1,0 +1,20 @@
+planned: PASS
+success: PASS
+trajectories: PASS
+coordinated_counts: PASS
+missing_row: PASS
+duplicate_id: PASS
+method_label: PASS
+attempts_used: PASS
+accepted: PASS
+diagnostic_as_acquisition: PASS
+missing_estimate: PASS
+failure_zero: PASS
+fabricated_failure: PASS
+estimate_matrix: PASS
+summary_mean: PASS
+summary_sd: PASS
+partial_as_complete: PASS
+unknown_schema: PASS
+byte_hash: PASS
+{"faults": 0, "mutations": 19, "controls": 0, "failed": []}

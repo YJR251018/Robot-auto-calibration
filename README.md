@@ -2,18 +2,22 @@
 
 广东工业大学机械专业本科生大创项目。先用 Python/OpenCV 研究 Eye-in-Hand 仿真，再研究采样、视野和标定精度。
 
-当前已完成 **M1 基础闭环、M2 离线采样与独立留出评价、三项扩展、W2 投影与可见性**。下一阶段为 W3 像素噪声与 PnP，尚未实施。当前没有 GUI 或机器人硬件控制。
+**最新本地交付（2026-11-26）**：[可信开发基线报告](reports/TRUSTED_BASELINE_20261126/README.md)与[本科生笔记](docs/TRUSTED_BASELINE_LEARNING_20261126.md)。R3及评价持久化已修复，327项测试通过，故障/损坏挑战和新旧数据核验见报告；本轮新增代码待独立审查。[最新续做位置](plans/TRUSTED_BASELINE_CONTINUE_20261126.md)。
+
+2026-11-29整理发布入口：[清理与发布检查](reports/RELEASE_20261129.md)、[M2局部验收总结](reports/M2_ACCEPTANCE_SUMMARY.md)、[下一长任务建议](plans/NEXT_LONG_TASK_PROPOSAL.md)、[本科生学习入口](docs/learning/START_HERE.md)。本次保存开发成果，不表示R2及可信基线已经通过独立审查。
+
+当前已完成 **M1/M2、W2投影、W3合成像素与PnP、W4有限预算采样、W5基础消融及W6/W7再现性与学习交付**。先读 [周验收报告](reports/week_report_20261123_20261129.md) 和 [学习路径](docs/week_learning_path.md)。独立审查与高级扩展待继续；当前没有GUI或机器人硬件控制。
 
 ## 从这里开始
 
 | 入口 | 用途 |
 | --- | --- |
-| [本轮交付报告](reports/M2_tonight_completion_20261123.md) | 已实现范围、测试与结果限制 |
+| [本轮交付报告](reports/week_report_20261123_20261129.md) | W1—W7基础交付、测试与结果限制 |
 | [文档导航](docs/README.md) | 坐标规范与本科生学习材料 |
 | [实验索引](experiments/README.md) | 正式实验、复现与开发小实验的位置 |
 | [报告索引](reports/README.md) | 开发、修复、核验和历史证据 |
 | [周计划](plans/WEEK_PLAN_20261123.md) / [实际进度](plans/progress.json) | 后续任务与可续做位置 |
-| [独立审查](reviews/second_review.md) | Claude 对 M1 修复的第二轮审查；M2/W2 待独立复审 |
+| [既有独立审查](reviews/second_review.md) / [W3—W5审查任务书](reports/W6_review_request_20261123.md) | Claude 对 M1 修复的第二轮审查；M2/W2及W3—W5独立审查尚待完成 |
 
 ## 安装与运行
 
@@ -25,7 +29,7 @@ python -m venv .venv
 $env:PYTHONDONTWRITEBYTECODE='1'
 $env:PYTHONIOENCODING='utf8'
 $env:MPLCONFIGDIR="$PWD\.venv\matplotlib-cache"
-.\.venv\Scripts\python.exe -W error -m pytest -q -p no:cacheprovider --basetemp=.venv\local-test-temp
+.\.venv\Scripts\python.exe -W error -m pytest -q -p no:cacheprovider --basetemp=_drafts/my_check/pytest -o tmp_path_retention_policy=all -o tmp_path_retention_count=100000
 .\.venv\Scripts\python.exe scripts\run_m2.py --config configs\m2_smoke.json --output experiments\M2_my_smoke
 .\.venv\Scripts\python.exe scripts\verify_m2.py --run experiments\M2_my_smoke --report reports\M2_my_verification.json
 ```
@@ -34,15 +38,16 @@ $env:MPLCONFIGDIR="$PWD\.venv\matplotlib-cache"
 
 ## 当前验证范围
 
-- 上轮完整测试 226 项通过；整理后的实际复查结果见[整理与上传记录](reports/repository_cleanup_20261123.md)。
+- W6保存的完整及隔离源码测试均为257项通过；证据见[再现性报告](reports/W6_reproducibility_report_20261123.md)。这是2026-11-23保存的结果，最新续做核验另存新报告。
 - M2 主实验与三个扩展合计 8640 次正式求解，W2 另有 60 次；全部成功并完成原始观测重放。各设置共享配对种子，重放不增加独立重复数。
 - W2 有 3600 个几何候选，1941 个满足当前可见性规则。预测无错判的验证使用理想训练，不能外推到像素噪声或粗初值。
-- 当前数据为理想位姿/合成二维投影点；没有真实角点检测、PnP、可达性、碰撞或实机精度验证。启发式收益和研究假设不等于创新性成果。
+- W3—W5共2460个正式评价试次，2130成功、330拒收；全部从保存观测重放，详见周验收报告。评价试次、内部求解调用和独立重复数不可混算。
+- 当前数据为理想位姿/合成二维投影点，已实现并运行PnP；没有真实图像角点检测、可达性、碰撞或实机精度验证。启发式收益和研究假设不等于创新性成果。
 
 ## 目录
 
 ```text
-src/handeye/      数学、仿真、求解、采样、评价、投影
+src/handeye/      数学、仿真、求解、采样、评价、投影、PnP、顺序采样
 tests/           自动测试
 scripts/         实验运行与核验 CLI
 configs/         冻结实验配置

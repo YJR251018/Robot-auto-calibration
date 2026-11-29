@@ -1,0 +1,12 @@
+{
+  "snapshot_files": 79,
+  "source_manifest_sha256": "48c0c1f5f95954805d677760f6b8717185c872ca601eafe3817d7c2148f35aeb",
+  "archive_sha256": "13b18381dc1cf1b200c5a448d98498df60e1ca1a4fc686b94e57bc53e82920a1",
+  "w3_failure_stages": {
+    "pnp": 42
+  },
+  "w3_failure_sigmas": {
+    "0.5": 8,
+    "1.0": 34
+  }
+}

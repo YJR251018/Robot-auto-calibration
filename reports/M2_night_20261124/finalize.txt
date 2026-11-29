@@ -1,0 +1,91 @@
+{
+  "result": "PASS",
+  "checks": {
+    "expected_only_source_changed": true,
+    "no_protected_file_missing": true,
+    "source_backup_matches": true,
+    "head_unchanged": true,
+    "index_unchanged": true,
+    "links_valid": true,
+    "new_run_artifacts_match": true,
+    "final_red_exposes_gap": true,
+    "targeted_pass": true,
+    "full_pass": true,
+    "replays_pass": true
+  },
+  "protected_before_count": 16828,
+  "unchanged_count": 16827,
+  "changed": [
+    "src\\handeye\\pixel_verification.py"
+  ],
+  "missing": [],
+  "broken_links": [],
+  "tests": {
+    "red": {
+      "tests": 22,
+      "failed": 17,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 1
+    },
+    "green": {
+      "tests": 29,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 1
+    },
+    "red_final": {
+      "tests": 23,
+      "failed": 17,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 1
+    },
+    "green_final": {
+      "tests": 30,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 0
+    },
+    "full": {
+      "tests": 280,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 0
+    }
+  },
+  "replays": {
+    "smoke_replay": {
+      "result": "PASS",
+      "trials": 20,
+      "replayed_solves": 20,
+      "replayed_pnp_frames": 200,
+      "failed_trials": 0
+    },
+    "W3_formal_replay": {
+      "result": "PASS",
+      "trials": 300,
+      "replayed_solves": 258,
+      "replayed_pnp_frames": 3000,
+      "failed_trials": 42
+    }
+  },
+  "smoke_status": {
+    "status": "complete",
+    "planned": 20,
+    "completed": 20,
+    "success": 20,
+    "failed": 0,
+    "pnp_frames": 200,
+    "pnp_failed": 0,
+    "baseline_passed": true
+  },
+  "source_sha256": "6176C0C9B04A8C5EFEF79F91A13BA1EC7718496CF2EF7127BCA695A8E5A26152",
+  "test_sha256": "832D464468D919A65A1C1432C80199D9B4118C48A5E59B06CB576B5E714B5CE5",
+  "independent_review": "pending",
+  "no_commit_or_upload": true,
+  "note": "One W3 verifier source changed; old experiments and existing reviews preserved. Developer validation only."
+}

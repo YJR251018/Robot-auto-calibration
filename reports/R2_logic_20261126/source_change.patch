@@ -1,0 +1,58 @@
+--- before/src/handeye/active_sampling.py
++++ after/src/handeye/active_sampling.py
+@@ -45,7 +45,11 @@
+ def run_active_path(t_b_g, observer, *, strategy, seed, camera, max_attempts=30, initial_count=8,
+                     stop_min_accepted=8, stable_updates=3, stop_rotation_rad=np.deg2rad(.1), stop_translation_m=.001,
+                     on_event=None):
+-    """PARK用于规划更新；停止只依赖已观察稳定性，不读取真值误差。"""
++    """PARK用于规划更新；停止只依赖已观察稳定性，不读取真值误差。
++
++    正常返回的events仅含实际采集。规划异常通过on_event记录独立的
++    planning_failed/v1诊断事件后原样抛出，不产生一次虚构采集或正常返回。
++    """
+     g=pose_stack(t_b_g)
+     if not 3<=initial_count<=max_attempts<=len(g): raise ValueError('初始化/预算非法')
+     events=[]; accepted=[]; observations=[]; residuals=[]
+@@ -55,7 +59,17 @@
+             candidate=step; scores=[]; decision='common_initialization'
+         else:
+             remaining=[i for i in range(len(g)) if i not in [e['candidate_id'] for e in events]]
+-            candidate,scores,decision=choose_next(g,remaining,accepted,strategy=strategy,seed=seed,camera=camera,x_est=x_est,y_est=y_est)
++            try:
++                candidate,scores,decision=choose_next(g,remaining,accepted,strategy=strategy,seed=seed,camera=camera,x_est=x_est,y_est=y_est)
++            except (Exception,KeyboardInterrupt) as exc:
++                # 尚未调用observer：不设attempt/observation，也不进入预算前缀。
++                failed=dict(event_type='planning_failed',event_schema_version=1,acquisition_attempted=False,
++                    attempts_used=step,next_attempt=step+1,candidate_id=None,strategy=strategy,selection_seed=seed,
++                    accepted_ids=accepted.copy(),remaining_ids=remaining.copy(),stable_updates=stable,
++                    x_est=None if x_est is None else x_est.tolist(),y_est=None if y_est is None else y_est.tolist(),
++                    error=dict(type=type(exc).__name__,message=str(exc)))
++                if on_event is not None: on_event(failed)
++                raise
+         try:
+             measurement=observer(candidate)
+         except (Exception,KeyboardInterrupt) as exc:
+--- before/src/handeye/active_experiments.py
++++ after/src/handeye/active_experiments.py
+@@ -70,6 +70,9 @@
+ 
+ 
+ def evaluate_path(raw,path,config,strategy,repeat):
++    # 失败决策不属于采集前缀；异常路径不能借较小预算伪装成完整评价。
++    if any(event.get('event_type')=='planning_failed' for event in path['events']):
++        raise ValueError('规划失败路径不能作为完整路径评价')
+     rows=[]; estimates={}
+     for budget in config.budgets:
+         events=path['events'][:budget]
+@@ -145,6 +148,11 @@
+                 current['strategy']=strategy; stage='acquisition'
+                 with (output/f'paths/{strategy}_{repeat:03d}.jsonl').open('w',encoding='utf-8') as f:
+                     def persist(event):
++                        nonlocal stage
++                        if event.get('event_type')=='planning_failed':
++                            stage='planning'
++                            current.update(attempts_used=event['attempts_used'],next_attempt=event['next_attempt'],
++                                           candidate_id=None,path_file=f'paths/{strategy}_{repeat:03d}.jsonl')
+                         f.write(json.dumps(event,ensure_ascii=False,allow_nan=False)+'\n'); f.flush()
+                     path=active_path(raw,config,strategy,repeat,on_event=persist)
+                 write_json(output/f'paths/{strategy}_{repeat:03d}_status.json',{k:v for k,v in path.items() if k!='events'})

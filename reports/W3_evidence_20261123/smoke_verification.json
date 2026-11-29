@@ -1,0 +1,7 @@
+{
+  "result": "PASS",
+  "trials": 20,
+  "replayed_solves": 20,
+  "replayed_pnp_frames": 200,
+  "failed_trials": 0
+}

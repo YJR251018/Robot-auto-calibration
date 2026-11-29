@@ -1,0 +1,79 @@
+{
+  "env": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONIOENCODING": "utf8",
+    "MPLCONFIGDIR": "D:\\Research\\Robot-auto-calibration\\.venv\\matplotlib-cache"
+  },
+  "jobs": [
+    {
+      "name": "historical_302",
+      "argv": [
+        "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--ignore=tests/test_active_verification.py",
+        "--ignore=tests/test_active_persistence.py",
+        "--ignore=tests/test_run_audit.py",
+        "--ignore=tests/test_trusted_math.py",
+        "--basetemp=.venv/M2_acceptance302_20261126",
+        "--junitxml=D:\\Research\\Robot-auto-calibration\\reports\\M2_acceptance_20261126\\historical_302.xml"
+      ],
+      "exitcode": 0,
+      "wall_seconds": 83.875
+    },
+    {
+      "name": "current_327",
+      "argv": [
+        "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/M2_acceptance327_20261126",
+        "--junitxml=D:\\Research\\Robot-auto-calibration\\reports\\M2_acceptance_20261126\\current_327.xml"
+      ],
+      "exitcode": 0,
+      "wall_seconds": 118.54699999999139
+    },
+    {
+      "name": "W3_replay",
+      "argv": [
+        "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+        "scripts/verify_pixels.py",
+        "--run",
+        "experiments/W3_pixels_20261123",
+        "--report",
+        "D:\\Research\\Robot-auto-calibration\\reports\\M2_acceptance_20261126\\W3_replay.json"
+      ],
+      "exitcode": 0,
+      "wall_seconds": 20.01600000000326
+    },
+    {
+      "name": "independent_recompute",
+      "argv": [
+        "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+        "D:\\Research\\Robot-auto-calibration\\reports\\M2_acceptance_20261126\\independent_recompute.py",
+        "experiments/W3_pixels_20261123"
+      ],
+      "exitcode": 0,
+      "wall_seconds": 11.953000000008615
+    },
+    {
+      "name": "tamper_tests",
+      "argv": [
+        "D:\\Research\\Robot-auto-calibration\\.venv\\Scripts\\python.exe",
+        "D:\\Research\\Robot-auto-calibration\\reports\\M2_acceptance_20261126\\tamper_tests.py"
+      ],
+      "exitcode": 0,
+      "wall_seconds": 112.70300000000861
+    }
+  ]
+}

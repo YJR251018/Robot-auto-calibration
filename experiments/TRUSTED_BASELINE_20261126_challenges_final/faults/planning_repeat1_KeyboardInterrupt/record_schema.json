@@ -1,0 +1,7 @@
+{
+  "name": "active_trial_records",
+  "version": 1,
+  "completed": "complete CSV rows after flush; expected refusals included",
+  "unexpected_trial": "failed_trial.json; uncommitted only",
+  "post_commit": "post_commit_error.json"
+}

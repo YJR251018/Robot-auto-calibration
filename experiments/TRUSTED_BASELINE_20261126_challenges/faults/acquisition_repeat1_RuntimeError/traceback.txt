@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_experiments.py", line 170, in run_active
+    path=active_path(raw,config,strategy,repeat,on_event=persist)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_experiments.py", line 66, in active_path
+    return run_active_path(raw['g'],lambda candidate:measurement(raw,candidate,config),strategy=strategy,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_sampling.py", line 74, in run_active_path
+    measurement=observer(candidate)
+                ^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_experiments.py", line 66, in <lambda>
+    return run_active_path(raw['g'],lambda candidate:measurement(raw,candidate,config),strategy=strategy,
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\scripts\run_validation_suite.py", line 54, in inject
+    raise exception('challenge '+case_id)
+RuntimeError: challenge acquisition_repeat1_RuntimeError

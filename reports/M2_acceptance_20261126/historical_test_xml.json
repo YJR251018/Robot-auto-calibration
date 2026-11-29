@@ -1,0 +1,34 @@
+{
+  "R1_full": {
+    "path": "reports/M2_night_20261124/full.xml",
+    "cases": 280,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 83.492
+  },
+  "R2_full": {
+    "path": "reports/R2_logic_20261126/full.xml",
+    "cases": 302,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 32.581
+  },
+  "trusted_baseline": {
+    "path": "reports/TRUSTED_BASELINE_20261126/baseline.xml",
+    "cases": 302,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 57.625
+  },
+  "trusted_final": {
+    "path": "reports/TRUSTED_BASELINE_20261126/full_final.xml",
+    "cases": 327,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 151.437
+  }
+}

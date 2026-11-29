@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "checks": {
+    "no_old_file_changed": true,
+    "no_old_file_missing": true,
+    "source_matches_manifest": true,
+    "archive_set_matches": true,
+    "archive_bytes_match": true,
+    "links_resolve": true,
+    "head_unchanged": true,
+    "index_unchanged": true,
+    "all_five_commands_passed": true,
+    "old_302_nodes_preserved": true
+  },
+  "protected_files": 25190,
+  "source_archive_files": 79,
+  "changed": [],
+  "missing": [],
+  "source_mismatch": [],
+  "zip_mismatch": [],
+  "broken_links": [],
+  "protection_policy": "All old files size/mtime; non-experiment and experiment metadata SHA256; W3 replay checks full hashes.",
+  "no_core_algorithm_edits": true,
+  "no_git_mutations": true
+}

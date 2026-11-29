@@ -1,0 +1,5 @@
+{
+  "stage": "update",
+  "repeat": 1,
+  "exception": "KeyboardInterrupt"
+}

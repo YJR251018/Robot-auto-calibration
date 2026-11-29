@@ -1,0 +1,544 @@
+{
+  "cwd": "D:\\Research\\Robot-auto-calibration",
+  "env": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONIOENCODING": "utf8",
+    "MPLCONFIGDIR": "D:\\Research\\Robot-auto-calibration\\.venv\\matplotlib-cache"
+  },
+  "commands": [
+    {
+      "stage": "baseline",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/trusted_baseline",
+        "--junitxml=reports/TRUSTED_BASELINE_20261126/baseline.xml"
+      ],
+      "exitcode": 0,
+      "log": "baseline.txt"
+    },
+    {
+      "stage": "red",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "tests/test_active_verification.py",
+        "tests/test_active_persistence.py",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/trusted_red",
+        "--junitxml=reports/TRUSTED_BASELINE_20261126/red.xml"
+      ],
+      "exitcode": 1,
+      "log": "red.txt"
+    },
+    {
+      "stage": "r3_green",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "tests/test_active_verification.py",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/trusted_r3",
+        "--junitxml=reports/TRUSTED_BASELINE_20261126/r3_green.xml"
+      ],
+      "exitcode": 0,
+      "log": "r3_green.txt"
+    },
+    {
+      "stage": "persistence_green",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "tests/test_active_persistence.py",
+        "tests/test_planning_failures.py",
+        "tests/test_active_experiments.py",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/trusted_persist",
+        "--junitxml=reports/TRUSTED_BASELINE_20261126/persistence_green.xml"
+      ],
+      "exitcode": 0,
+      "log": "persistence_green.txt"
+    },
+    {
+      "stage": "audit_green",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "tests/test_active_verification.py",
+        "tests/test_active_persistence.py",
+        "tests/test_run_audit.py",
+        "tests/test_planning_failures.py",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/trusted_audit",
+        "--junitxml=reports/TRUSTED_BASELINE_20261126/audit_green.xml"
+      ],
+      "exitcode": 0,
+      "log": "audit_green.txt"
+    },
+    {
+      "stage": "math",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "tests/test_trusted_math.py",
+        "tests/test_m1.py",
+        "tests/test_m2_math.py",
+        "tests/test_camera.py",
+        "tests/test_pnp.py",
+        "tests/test_review_fixes.py",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/trusted_math",
+        "--junitxml=reports/TRUSTED_BASELINE_20261126/math.xml"
+      ],
+      "exitcode": 0,
+      "log": "math.txt"
+    },
+    {
+      "stage": "full",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/trusted_full",
+        "--junitxml=reports/TRUSTED_BASELINE_20261126/full.xml"
+      ],
+      "exitcode": 0,
+      "log": "full.txt"
+    },
+    {
+      "stage": "full_final",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/trusted_full_final",
+        "--junitxml=reports/TRUSTED_BASELINE_20261126/full_final.xml"
+      ],
+      "exitcode": 0,
+      "log": "full_final.txt"
+    },
+    {
+      "stage": "W4_active_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/W4_active_20261123",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/W4_active_replay.json"
+      ],
+      "exitcode": 0,
+      "log": "W4_active_replay.txt"
+    },
+    {
+      "stage": "W4_active_audit",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/audit_active.py",
+        "--run",
+        "experiments/W4_active_20261123",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/W4_active_audit.json"
+      ],
+      "exitcode": 0,
+      "log": "W4_active_audit.txt"
+    },
+    {
+      "stage": "W5_margin0_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/W5_margin0_20261123",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/W5_margin0_replay.json"
+      ],
+      "exitcode": 0,
+      "log": "W5_margin0_replay.txt"
+    },
+    {
+      "stage": "W5_margin0_audit",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/audit_active.py",
+        "--run",
+        "experiments/W5_margin0_20261123",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/W5_margin0_audit.json"
+      ],
+      "exitcode": 0,
+      "log": "W5_margin0_audit.txt"
+    },
+    {
+      "stage": "W5_margin48_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/W5_margin48_20261123",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/W5_margin48_replay.json"
+      ],
+      "exitcode": 0,
+      "log": "W5_margin48_replay.txt"
+    },
+    {
+      "stage": "W5_margin48_audit",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/audit_active.py",
+        "--run",
+        "experiments/W5_margin48_20261123",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/W5_margin48_audit.json"
+      ],
+      "exitcode": 0,
+      "log": "W5_margin48_audit.txt"
+    },
+    {
+      "stage": "W5_scene2_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/W5_scene2_20261123",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/W5_scene2_replay.json"
+      ],
+      "exitcode": 0,
+      "log": "W5_scene2_replay.txt"
+    },
+    {
+      "stage": "W5_scene2_audit",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/audit_active.py",
+        "--run",
+        "experiments/W5_scene2_20261123",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/W5_scene2_audit.json"
+      ],
+      "exitcode": 0,
+      "log": "W5_scene2_audit.txt"
+    },
+    {
+      "stage": "W5_pixel05_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/W5_pixel05_20261123",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/W5_pixel05_replay.json"
+      ],
+      "exitcode": 0,
+      "log": "W5_pixel05_replay.txt"
+    },
+    {
+      "stage": "W5_pixel05_audit",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/audit_active.py",
+        "--run",
+        "experiments/W5_pixel05_20261123",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/W5_pixel05_audit.json"
+      ],
+      "exitcode": 0,
+      "log": "W5_pixel05_audit.txt"
+    },
+    {
+      "stage": "sigma0.1_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/TRUSTED_BASELINE_20261126_sigma0.1",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/sigma0.1_replay.json"
+      ],
+      "exitcode": 0,
+      "log": "sigma0.1_replay.txt"
+    },
+    {
+      "stage": "sigma0.1_audit",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/audit_active.py",
+        "--run",
+        "experiments/TRUSTED_BASELINE_20261126_sigma0.1",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/sigma0.1_audit.json"
+      ],
+      "exitcode": 0,
+      "log": "sigma0.1_audit.txt"
+    },
+    {
+      "stage": "sigma0.3_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/TRUSTED_BASELINE_20261126_sigma0.3",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/sigma0.3_replay.json"
+      ],
+      "exitcode": 0,
+      "log": "sigma0.3_replay.txt"
+    },
+    {
+      "stage": "sigma0.3_audit",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/audit_active.py",
+        "--run",
+        "experiments/TRUSTED_BASELINE_20261126_sigma0.3",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/sigma0.3_audit.json"
+      ],
+      "exitcode": 0,
+      "log": "sigma0.3_audit.txt"
+    },
+    {
+      "stage": "sigma0.5_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/TRUSTED_BASELINE_20261126_sigma0.5",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/sigma0.5_replay.json"
+      ],
+      "exitcode": 0,
+      "log": "sigma0.5_replay.txt"
+    },
+    {
+      "stage": "sigma0.5_audit",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/audit_active.py",
+        "--run",
+        "experiments/TRUSTED_BASELINE_20261126_sigma0.5",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/sigma0.5_audit.json"
+      ],
+      "exitcode": 0,
+      "log": "sigma0.5_audit.txt"
+    },
+    {
+      "stage": "manual_example_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/TRUSTED_BASELINE_20261126_cross_process",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/manual_example_replay.json"
+      ],
+      "exitcode": 0,
+      "log": "manual_example_replay.txt"
+    },
+    {
+      "stage": "manual_example_audit",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/audit_active.py",
+        "--run",
+        "experiments/TRUSTED_BASELINE_20261126_cross_process",
+        "--report",
+        "reports/TRUSTED_BASELINE_20261126/manual_example_audit.json"
+      ],
+      "exitcode": 0,
+      "log": "manual_example_audit.txt"
+    },
+    {
+      "stage": "sigma0.1_run",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/run_active.py",
+        "--config",
+        "configs/trusted_baseline_sigma0.1.json",
+        "--output",
+        "experiments/TRUSTED_BASELINE_20261126_sigma0.1"
+      ],
+      "exitcode": 0,
+      "log": "sigma0.1_run.txt"
+    },
+    {
+      "stage": "sigma0.3_run",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/run_active.py",
+        "--config",
+        "configs/trusted_baseline_sigma0.3.json",
+        "--output",
+        "experiments/TRUSTED_BASELINE_20261126_sigma0.3"
+      ],
+      "exitcode": 0,
+      "log": "sigma0.3_run.txt"
+    },
+    {
+      "stage": "sigma0.5_run",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/run_active.py",
+        "--config",
+        "configs/trusted_baseline_sigma0.5.json",
+        "--output",
+        "experiments/TRUSTED_BASELINE_20261126_sigma0.5"
+      ],
+      "exitcode": 0,
+      "log": "sigma0.5_run.txt"
+    },
+    {
+      "stage": "cross_run",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/run_active.py",
+        "--config",
+        "configs/trusted_baseline_sigma0.3.json",
+        "--output",
+        "experiments/TRUSTED_BASELINE_20261126_cross_process"
+      ],
+      "exitcode": 0,
+      "log": "cross_run.txt"
+    },
+    {
+      "stage": "challenges",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/run_validation_suite.py",
+        "--output",
+        "experiments/TRUSTED_BASELINE_20261126_challenges"
+      ],
+      "exitcode": 0,
+      "log": "challenges.txt"
+    },
+    {
+      "stage": "mutations_final",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/run_validation_suite.py",
+        "--output",
+        "experiments/TRUSTED_BASELINE_20261126_mutations_final",
+        "--mutations-only"
+      ],
+      "exitcode": 0,
+      "log": "mutations_final.txt"
+    },
+    {
+      "stage": "challenges_final",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/run_validation_suite.py",
+        "--output",
+        "experiments/TRUSTED_BASELINE_20261126_challenges_final"
+      ],
+      "exitcode": 0,
+      "log": "challenges_final.txt"
+    },
+    {
+      "stage": "delivery",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "reports/TRUSTED_BASELINE_20261126/build_delivery.py"
+      ],
+      "exitcode": 0,
+      "log": "build_delivery_final.txt"
+    }
+  ],
+  "per_fault_argv": "experiments/TRUSTED_BASELINE_20261126_challenges_final/challenges.json"
+}

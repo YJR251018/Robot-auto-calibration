@@ -1,0 +1,19 @@
+{
+  "trial_id": "random_001_B12_PARK",
+  "repeat": 1,
+  "strategy": "random",
+  "budget": 12,
+  "method": "PARK",
+  "stage": "evaluate",
+  "committed": false,
+  "error": {
+    "type": "RuntimeError",
+    "message": "challenge evaluate_repeat1_RuntimeError"
+  },
+  "rotation_error_deg": "",
+  "translation_error_mm": "",
+  "point_rmse_mm": "",
+  "point_max_mm": "",
+  "closure_rotation_rmse_deg": "",
+  "closure_translation_rmse_mm": ""
+}

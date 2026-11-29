@@ -1,0 +1,97 @@
+solvePnPGeneric(objectPoints, imagePoints, cameraMatrix, distCoeffs[, rvecs[, tvecs[, useExtrinsicGuess[, flags[, rvec[, tvec[, reprojectionError]]]]]]]) -> retval, rvecs, tvecs, reprojectionError
+.   @brief Finds an object pose \f$ {}^{c}\mathbf{T}_o \f$ from 3D-2D point correspondences.
+.   
+.   ![Perspective projection, from object to camera frame](pics/pinhole_homogeneous_transformation.jpg){ width=50% }
+.   
+.   @see @ref calib3d_solvePnP
+.   
+.   This function returns a list of all the possible solutions (a solution is a <rotation vector, translation vector>
+.   couple), depending on the number of input points and the chosen method:
+.   - P3P methods (@ref SOLVEPNP_P3P, @ref SOLVEPNP_AP3P): 3 or 4 input points. Number of returned solutions can be between 0 and 4 with 3 input points.
+.   - @ref SOLVEPNP_IPPE Input points must be >= 4 and object points must be coplanar. Returns 2 solutions.
+.   - @ref SOLVEPNP_IPPE_SQUARE Special case suitable for marker pose estimation.
+.   Number of input points must be 4 and 2 solutions are returned. Object points must be defined in the following order:
+.     - point 0: [-squareLength / 2,  squareLength / 2, 0]
+.     - point 1: [ squareLength / 2,  squareLength / 2, 0]
+.     - point 2: [ squareLength / 2, -squareLength / 2, 0]
+.     - point 3: [-squareLength / 2, -squareLength / 2, 0]
+.   - for all the other flags, number of input points must be >= 4 and object points can be in any configuration.
+.   Only 1 solution is returned.
+.   
+.   @param objectPoints Array of object points in the object coordinate space, Nx3 1-channel or
+.   1xN/Nx1 3-channel, where N is the number of points. vector\<Point3d\> can be also passed here.
+.   @param imagePoints Array of corresponding image points, Nx2 1-channel or 1xN/Nx1 2-channel,
+.   where N is the number of points. vector\<Point2d\> can be also passed here.
+.   @param cameraMatrix Input camera intrinsic matrix \f$\cameramatrix{A}\f$ .
+.   @param distCoeffs Input vector of distortion coefficients
+.   \f$\distcoeffs\f$. If the vector is NULL/empty, the zero distortion coefficients are
+.   assumed.
+.   @param rvecs Vector of output rotation vectors (see @ref Rodrigues ) that, together with tvecs, brings points from
+.   the model coordinate system to the camera coordinate system.
+.   @param tvecs Vector of output translation vectors.
+.   @param useExtrinsicGuess Parameter used for #SOLVEPNP_ITERATIVE. If true (1), the function uses
+.   the provided rvec and tvec values as initial approximations of the rotation and translation
+.   vectors, respectively, and further optimizes them.
+.   @param flags Method for solving a PnP problem: see @ref calib3d_solvePnP_flags
+.   @param rvec Rotation vector used to initialize an iterative PnP refinement algorithm, when flag is @ref SOLVEPNP_ITERATIVE
+.   and useExtrinsicGuess is set to true.
+.   @param tvec Translation vector used to initialize an iterative PnP refinement algorithm, when flag is @ref SOLVEPNP_ITERATIVE
+.   and useExtrinsicGuess is set to true.
+.   @param reprojectionError Optional vector of reprojection error, that is the RMS error
+.   (\f$ \text{RMSE} = \sqrt{\frac{\sum_{i}^{N} \left ( \hat{y_i} - y_i \right )^2}{N}} \f$) between the input image points
+.   and the 3D object points projected with the estimated pose.
+.   
+.   More information is described in @ref calib3d_solvePnP
+.   
+.   @note
+.      -   An example of how to use solvePnP for planar augmented reality can be found at
+.           opencv_source_code/samples/python/plane_ar.py
+.      -   If you are using Python:
+.           - Numpy array slices won't work as input because solvePnP requires contiguous
+.           arrays (enforced by the assertion using cv::Mat::checkVector() around line 55 of
+.           modules/3d/src/solvepnp.cpp version 2.4.9)
+.           - The P3P algorithm requires image points to be in an array of shape (N,1,2) due
+.           to its calling of #undistortPoints (around line 75 of modules/3d/src/solvepnp.cpp version 2.4.9)
+.           which requires 2-channel information.
+.           - Thus, given some data D = np.array(...) where D.shape = (N,M), in order to use a subset of
+.           it as, e.g., imagePoints, one must effectively copy it into a new array: imagePoints =
+.           np.ascontiguousarray(D[:,:2]).reshape((N,1,2))
+.      -   The minimum number of points is 4 in the general case. In the case of @ref SOLVEPNP_P3P and @ref SOLVEPNP_AP3P
+.          methods, it is required to use exactly 4 points (the first 3 points are used to estimate all the solutions
+.          of the P3P problem, the last one is used to retain the best solution that minimizes the reprojection error).
+.      -   With @ref SOLVEPNP_ITERATIVE method and `useExtrinsicGuess=true`, the minimum number of points is 3 (3 points
+.          are sufficient to compute a pose but there are up to 4 solutions). The initial solution should be close to the
+.          global solution to converge.
+.      -   With @ref SOLVEPNP_IPPE input points must be >= 4 and object points must be coplanar.
+.      -   With @ref SOLVEPNP_IPPE_SQUARE this is a special case suitable for marker pose estimation.
+.          Number of input points must be 4. Object points must be defined in the following order:
+.            - point 0: [-squareLength / 2,  squareLength / 2, 0]
+.            - point 1: [ squareLength / 2,  squareLength / 2, 0]
+.            - point 2: [ squareLength / 2, -squareLength / 2, 0]
+.            - point 3: [-squareLength / 2, -squareLength / 2, 0]
+.      -   With @ref SOLVEPNP_SQPNP input points must be >= 3
+
+solvePnPRefineLM(objectPoints, imagePoints, cameraMatrix, distCoeffs, rvec, tvec[, criteria]) -> rvec, tvec
+.   @brief Refine a pose (the translation and the rotation that transform a 3D point expressed in the object coordinate frame
+.   to the camera coordinate frame) from a 3D-2D point correspondences and starting from an initial solution.
+.   
+.   @see @ref calib3d_solvePnP
+.   
+.   @param objectPoints Array of object points in the object coordinate space, Nx3 1-channel or 1xN/Nx1 3-channel,
+.   where N is the number of points. vector\<Point3d\> can also be passed here.
+.   @param imagePoints Array of corresponding image points, Nx2 1-channel or 1xN/Nx1 2-channel,
+.   where N is the number of points. vector\<Point2d\> can also be passed here.
+.   @param cameraMatrix Input camera intrinsic matrix \f$\cameramatrix{A}\f$ .
+.   @param distCoeffs Input vector of distortion coefficients
+.   \f$\distcoeffs\f$. If the vector is NULL/empty, the zero distortion coefficients are
+.   assumed.
+.   @param rvec Input/Output rotation vector (see @ref Rodrigues ) that, together with tvec, brings points from
+.   the model coordinate system to the camera coordinate system. Input values are used as an initial solution.
+.   @param tvec Input/Output translation vector. Input values are used as an initial solution.
+.   @param criteria Criteria when to stop the Levenberg-Marquard iterative algorithm.
+.   
+.   The function refines the object pose given at least 3 object points, their corresponding image
+.   projections, an initial solution for the rotation and translation vector,
+.   as well as the camera intrinsic matrix and the distortion coefficients.
+.   The function minimizes the projection error with respect to the rotation and the translation vectors, according
+.   to a Levenberg-Marquardt iterative minimization @cite Madsen04 @cite Eade13 process.

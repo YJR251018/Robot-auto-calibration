@@ -12,4 +12,4 @@
 | camera | 针孔投影、可见性和训练估计接口 |
 | projection_experiment、projection_verification | W2几何实验及核验 |
 
-运行入口在 ../scripts/，测试在 ../tests/。目前没有PnP、真实角点检测或机器人控制。
+新增pnp、pixel_experiments/pixel_verification用于合成像素与PnP闭环；active_sampling、active_experiments/active_verification用于有限预算顺序采样。运行入口在scripts，测试在tests；真实角点检测与机器人控制尚未实现。

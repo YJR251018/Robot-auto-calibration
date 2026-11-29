@@ -1,0 +1,1802 @@
+[
+  {
+    "trial_id": "sigma0_000_PARK",
+    "sigma": 0.0,
+    "repeat": 0,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_000_TSAI",
+    "sigma": 0.0,
+    "repeat": 0,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_001_PARK",
+    "sigma": 0.0,
+    "repeat": 1,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_001_TSAI",
+    "sigma": 0.0,
+    "repeat": 1,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_002_PARK",
+    "sigma": 0.0,
+    "repeat": 2,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_002_TSAI",
+    "sigma": 0.0,
+    "repeat": 2,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_003_PARK",
+    "sigma": 0.0,
+    "repeat": 3,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_003_TSAI",
+    "sigma": 0.0,
+    "repeat": 3,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_004_PARK",
+    "sigma": 0.0,
+    "repeat": 4,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_004_TSAI",
+    "sigma": 0.0,
+    "repeat": 4,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_005_PARK",
+    "sigma": 0.0,
+    "repeat": 5,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_005_TSAI",
+    "sigma": 0.0,
+    "repeat": 5,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_006_PARK",
+    "sigma": 0.0,
+    "repeat": 6,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_006_TSAI",
+    "sigma": 0.0,
+    "repeat": 6,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_007_PARK",
+    "sigma": 0.0,
+    "repeat": 7,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_007_TSAI",
+    "sigma": 0.0,
+    "repeat": 7,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_008_PARK",
+    "sigma": 0.0,
+    "repeat": 8,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_008_TSAI",
+    "sigma": 0.0,
+    "repeat": 8,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_009_PARK",
+    "sigma": 0.0,
+    "repeat": 9,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_009_TSAI",
+    "sigma": 0.0,
+    "repeat": 9,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_010_PARK",
+    "sigma": 0.0,
+    "repeat": 10,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_010_TSAI",
+    "sigma": 0.0,
+    "repeat": 10,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_011_PARK",
+    "sigma": 0.0,
+    "repeat": 11,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_011_TSAI",
+    "sigma": 0.0,
+    "repeat": 11,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_012_PARK",
+    "sigma": 0.0,
+    "repeat": 12,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_012_TSAI",
+    "sigma": 0.0,
+    "repeat": 12,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_013_PARK",
+    "sigma": 0.0,
+    "repeat": 13,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_013_TSAI",
+    "sigma": 0.0,
+    "repeat": 13,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_014_PARK",
+    "sigma": 0.0,
+    "repeat": 14,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_014_TSAI",
+    "sigma": 0.0,
+    "repeat": 14,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_015_PARK",
+    "sigma": 0.0,
+    "repeat": 15,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_015_TSAI",
+    "sigma": 0.0,
+    "repeat": 15,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_016_PARK",
+    "sigma": 0.0,
+    "repeat": 16,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_016_TSAI",
+    "sigma": 0.0,
+    "repeat": 16,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_017_PARK",
+    "sigma": 0.0,
+    "repeat": 17,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_017_TSAI",
+    "sigma": 0.0,
+    "repeat": 17,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_018_PARK",
+    "sigma": 0.0,
+    "repeat": 18,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_018_TSAI",
+    "sigma": 0.0,
+    "repeat": 18,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_019_PARK",
+    "sigma": 0.0,
+    "repeat": 19,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_019_TSAI",
+    "sigma": 0.0,
+    "repeat": 19,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_020_PARK",
+    "sigma": 0.0,
+    "repeat": 20,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_020_TSAI",
+    "sigma": 0.0,
+    "repeat": 20,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_021_PARK",
+    "sigma": 0.0,
+    "repeat": 21,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_021_TSAI",
+    "sigma": 0.0,
+    "repeat": 21,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_022_PARK",
+    "sigma": 0.0,
+    "repeat": 22,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_022_TSAI",
+    "sigma": 0.0,
+    "repeat": 22,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_023_PARK",
+    "sigma": 0.0,
+    "repeat": 23,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_023_TSAI",
+    "sigma": 0.0,
+    "repeat": 23,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_024_PARK",
+    "sigma": 0.0,
+    "repeat": 24,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_024_TSAI",
+    "sigma": 0.0,
+    "repeat": 24,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_025_PARK",
+    "sigma": 0.0,
+    "repeat": 25,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_025_TSAI",
+    "sigma": 0.0,
+    "repeat": 25,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_026_PARK",
+    "sigma": 0.0,
+    "repeat": 26,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_026_TSAI",
+    "sigma": 0.0,
+    "repeat": 26,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_027_PARK",
+    "sigma": 0.0,
+    "repeat": 27,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_027_TSAI",
+    "sigma": 0.0,
+    "repeat": 27,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_028_PARK",
+    "sigma": 0.0,
+    "repeat": 28,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_028_TSAI",
+    "sigma": 0.0,
+    "repeat": 28,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0_029_PARK",
+    "sigma": 0.0,
+    "repeat": 29,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0_029_TSAI",
+    "sigma": 0.0,
+    "repeat": 29,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_000_PARK",
+    "sigma": 0.1,
+    "repeat": 0,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_000_TSAI",
+    "sigma": 0.1,
+    "repeat": 0,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_001_PARK",
+    "sigma": 0.1,
+    "repeat": 1,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_001_TSAI",
+    "sigma": 0.1,
+    "repeat": 1,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_002_PARK",
+    "sigma": 0.1,
+    "repeat": 2,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_002_TSAI",
+    "sigma": 0.1,
+    "repeat": 2,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_003_PARK",
+    "sigma": 0.1,
+    "repeat": 3,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_003_TSAI",
+    "sigma": 0.1,
+    "repeat": 3,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_004_PARK",
+    "sigma": 0.1,
+    "repeat": 4,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_004_TSAI",
+    "sigma": 0.1,
+    "repeat": 4,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_005_PARK",
+    "sigma": 0.1,
+    "repeat": 5,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_005_TSAI",
+    "sigma": 0.1,
+    "repeat": 5,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_006_PARK",
+    "sigma": 0.1,
+    "repeat": 6,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_006_TSAI",
+    "sigma": 0.1,
+    "repeat": 6,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_007_PARK",
+    "sigma": 0.1,
+    "repeat": 7,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_007_TSAI",
+    "sigma": 0.1,
+    "repeat": 7,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_008_PARK",
+    "sigma": 0.1,
+    "repeat": 8,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_008_TSAI",
+    "sigma": 0.1,
+    "repeat": 8,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_009_PARK",
+    "sigma": 0.1,
+    "repeat": 9,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_009_TSAI",
+    "sigma": 0.1,
+    "repeat": 9,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_010_PARK",
+    "sigma": 0.1,
+    "repeat": 10,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_010_TSAI",
+    "sigma": 0.1,
+    "repeat": 10,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_011_PARK",
+    "sigma": 0.1,
+    "repeat": 11,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_011_TSAI",
+    "sigma": 0.1,
+    "repeat": 11,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_012_PARK",
+    "sigma": 0.1,
+    "repeat": 12,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_012_TSAI",
+    "sigma": 0.1,
+    "repeat": 12,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_013_PARK",
+    "sigma": 0.1,
+    "repeat": 13,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_013_TSAI",
+    "sigma": 0.1,
+    "repeat": 13,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_014_PARK",
+    "sigma": 0.1,
+    "repeat": 14,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_014_TSAI",
+    "sigma": 0.1,
+    "repeat": 14,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_015_PARK",
+    "sigma": 0.1,
+    "repeat": 15,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_015_TSAI",
+    "sigma": 0.1,
+    "repeat": 15,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_016_PARK",
+    "sigma": 0.1,
+    "repeat": 16,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_016_TSAI",
+    "sigma": 0.1,
+    "repeat": 16,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_017_PARK",
+    "sigma": 0.1,
+    "repeat": 17,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_017_TSAI",
+    "sigma": 0.1,
+    "repeat": 17,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_018_PARK",
+    "sigma": 0.1,
+    "repeat": 18,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_018_TSAI",
+    "sigma": 0.1,
+    "repeat": 18,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_019_PARK",
+    "sigma": 0.1,
+    "repeat": 19,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_019_TSAI",
+    "sigma": 0.1,
+    "repeat": 19,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_020_PARK",
+    "sigma": 0.1,
+    "repeat": 20,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_020_TSAI",
+    "sigma": 0.1,
+    "repeat": 20,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_021_PARK",
+    "sigma": 0.1,
+    "repeat": 21,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_021_TSAI",
+    "sigma": 0.1,
+    "repeat": 21,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_022_PARK",
+    "sigma": 0.1,
+    "repeat": 22,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_022_TSAI",
+    "sigma": 0.1,
+    "repeat": 22,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_023_PARK",
+    "sigma": 0.1,
+    "repeat": 23,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_023_TSAI",
+    "sigma": 0.1,
+    "repeat": 23,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_024_PARK",
+    "sigma": 0.1,
+    "repeat": 24,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_024_TSAI",
+    "sigma": 0.1,
+    "repeat": 24,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_025_PARK",
+    "sigma": 0.1,
+    "repeat": 25,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_025_TSAI",
+    "sigma": 0.1,
+    "repeat": 25,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_026_PARK",
+    "sigma": 0.1,
+    "repeat": 26,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_026_TSAI",
+    "sigma": 0.1,
+    "repeat": 26,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_027_PARK",
+    "sigma": 0.1,
+    "repeat": 27,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_027_TSAI",
+    "sigma": 0.1,
+    "repeat": 27,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_028_PARK",
+    "sigma": 0.1,
+    "repeat": 28,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_028_TSAI",
+    "sigma": 0.1,
+    "repeat": 28,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.1_029_PARK",
+    "sigma": 0.1,
+    "repeat": 29,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.1_029_TSAI",
+    "sigma": 0.1,
+    "repeat": 29,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_000_PARK",
+    "sigma": 0.3,
+    "repeat": 0,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_000_TSAI",
+    "sigma": 0.3,
+    "repeat": 0,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_001_PARK",
+    "sigma": 0.3,
+    "repeat": 1,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_001_TSAI",
+    "sigma": 0.3,
+    "repeat": 1,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_002_PARK",
+    "sigma": 0.3,
+    "repeat": 2,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_002_TSAI",
+    "sigma": 0.3,
+    "repeat": 2,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_003_PARK",
+    "sigma": 0.3,
+    "repeat": 3,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_003_TSAI",
+    "sigma": 0.3,
+    "repeat": 3,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_004_PARK",
+    "sigma": 0.3,
+    "repeat": 4,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_004_TSAI",
+    "sigma": 0.3,
+    "repeat": 4,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_005_PARK",
+    "sigma": 0.3,
+    "repeat": 5,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_005_TSAI",
+    "sigma": 0.3,
+    "repeat": 5,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_006_PARK",
+    "sigma": 0.3,
+    "repeat": 6,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_006_TSAI",
+    "sigma": 0.3,
+    "repeat": 6,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_007_PARK",
+    "sigma": 0.3,
+    "repeat": 7,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_007_TSAI",
+    "sigma": 0.3,
+    "repeat": 7,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_008_PARK",
+    "sigma": 0.3,
+    "repeat": 8,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_008_TSAI",
+    "sigma": 0.3,
+    "repeat": 8,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_009_PARK",
+    "sigma": 0.3,
+    "repeat": 9,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_009_TSAI",
+    "sigma": 0.3,
+    "repeat": 9,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_010_PARK",
+    "sigma": 0.3,
+    "repeat": 10,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_010_TSAI",
+    "sigma": 0.3,
+    "repeat": 10,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_011_PARK",
+    "sigma": 0.3,
+    "repeat": 11,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_011_TSAI",
+    "sigma": 0.3,
+    "repeat": 11,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_012_PARK",
+    "sigma": 0.3,
+    "repeat": 12,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_012_TSAI",
+    "sigma": 0.3,
+    "repeat": 12,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_013_PARK",
+    "sigma": 0.3,
+    "repeat": 13,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_013_TSAI",
+    "sigma": 0.3,
+    "repeat": 13,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_014_PARK",
+    "sigma": 0.3,
+    "repeat": 14,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_014_TSAI",
+    "sigma": 0.3,
+    "repeat": 14,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_015_PARK",
+    "sigma": 0.3,
+    "repeat": 15,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_015_TSAI",
+    "sigma": 0.3,
+    "repeat": 15,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_016_PARK",
+    "sigma": 0.3,
+    "repeat": 16,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_016_TSAI",
+    "sigma": 0.3,
+    "repeat": 16,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_017_PARK",
+    "sigma": 0.3,
+    "repeat": 17,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_017_TSAI",
+    "sigma": 0.3,
+    "repeat": 17,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_018_PARK",
+    "sigma": 0.3,
+    "repeat": 18,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_018_TSAI",
+    "sigma": 0.3,
+    "repeat": 18,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_019_PARK",
+    "sigma": 0.3,
+    "repeat": 19,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_019_TSAI",
+    "sigma": 0.3,
+    "repeat": 19,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_020_PARK",
+    "sigma": 0.3,
+    "repeat": 20,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_020_TSAI",
+    "sigma": 0.3,
+    "repeat": 20,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_021_PARK",
+    "sigma": 0.3,
+    "repeat": 21,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_021_TSAI",
+    "sigma": 0.3,
+    "repeat": 21,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_022_PARK",
+    "sigma": 0.3,
+    "repeat": 22,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_022_TSAI",
+    "sigma": 0.3,
+    "repeat": 22,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_023_PARK",
+    "sigma": 0.3,
+    "repeat": 23,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_023_TSAI",
+    "sigma": 0.3,
+    "repeat": 23,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_024_PARK",
+    "sigma": 0.3,
+    "repeat": 24,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_024_TSAI",
+    "sigma": 0.3,
+    "repeat": 24,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_025_PARK",
+    "sigma": 0.3,
+    "repeat": 25,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_025_TSAI",
+    "sigma": 0.3,
+    "repeat": 25,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_026_PARK",
+    "sigma": 0.3,
+    "repeat": 26,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_026_TSAI",
+    "sigma": 0.3,
+    "repeat": 26,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_027_PARK",
+    "sigma": 0.3,
+    "repeat": 27,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_027_TSAI",
+    "sigma": 0.3,
+    "repeat": 27,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_028_PARK",
+    "sigma": 0.3,
+    "repeat": 28,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_028_TSAI",
+    "sigma": 0.3,
+    "repeat": 28,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.3_029_PARK",
+    "sigma": 0.3,
+    "repeat": 29,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.3_029_TSAI",
+    "sigma": 0.3,
+    "repeat": 29,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_000_PARK",
+    "sigma": 0.5,
+    "repeat": 0,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_000_TSAI",
+    "sigma": 0.5,
+    "repeat": 0,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_001_PARK",
+    "sigma": 0.5,
+    "repeat": 1,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_001_TSAI",
+    "sigma": 0.5,
+    "repeat": 1,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_002_PARK",
+    "sigma": 0.5,
+    "repeat": 2,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_002_TSAI",
+    "sigma": 0.5,
+    "repeat": 2,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_003_PARK",
+    "sigma": 0.5,
+    "repeat": 3,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_003_TSAI",
+    "sigma": 0.5,
+    "repeat": 3,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_004_PARK",
+    "sigma": 0.5,
+    "repeat": 4,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_004_TSAI",
+    "sigma": 0.5,
+    "repeat": 4,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_005_PARK",
+    "sigma": 0.5,
+    "repeat": 5,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_005_TSAI",
+    "sigma": 0.5,
+    "repeat": 5,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_006_PARK",
+    "sigma": 0.5,
+    "repeat": 6,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_006_TSAI",
+    "sigma": 0.5,
+    "repeat": 6,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_007_PARK",
+    "sigma": 0.5,
+    "repeat": 7,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_007_TSAI",
+    "sigma": 0.5,
+    "repeat": 7,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_008_PARK",
+    "sigma": 0.5,
+    "repeat": 8,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_008_TSAI",
+    "sigma": 0.5,
+    "repeat": 8,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_009_PARK",
+    "sigma": 0.5,
+    "repeat": 9,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_009_TSAI",
+    "sigma": 0.5,
+    "repeat": 9,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_010_PARK",
+    "sigma": 0.5,
+    "repeat": 10,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_010_TSAI",
+    "sigma": 0.5,
+    "repeat": 10,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_011_PARK",
+    "sigma": 0.5,
+    "repeat": 11,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_011_TSAI",
+    "sigma": 0.5,
+    "repeat": 11,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_012_PARK",
+    "sigma": 0.5,
+    "repeat": 12,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_012_TSAI",
+    "sigma": 0.5,
+    "repeat": 12,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_013_PARK",
+    "sigma": 0.5,
+    "repeat": 13,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_013_TSAI",
+    "sigma": 0.5,
+    "repeat": 13,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_014_PARK",
+    "sigma": 0.5,
+    "repeat": 14,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_014_TSAI",
+    "sigma": 0.5,
+    "repeat": 14,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_015_PARK",
+    "sigma": 0.5,
+    "repeat": 15,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_015_TSAI",
+    "sigma": 0.5,
+    "repeat": 15,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_016_PARK",
+    "sigma": 0.5,
+    "repeat": 16,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_016_TSAI",
+    "sigma": 0.5,
+    "repeat": 16,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_017_PARK",
+    "sigma": 0.5,
+    "repeat": 17,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_017_TSAI",
+    "sigma": 0.5,
+    "repeat": 17,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_018_PARK",
+    "sigma": 0.5,
+    "repeat": 18,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_018_TSAI",
+    "sigma": 0.5,
+    "repeat": 18,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_019_PARK",
+    "sigma": 0.5,
+    "repeat": 19,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_019_TSAI",
+    "sigma": 0.5,
+    "repeat": 19,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_020_PARK",
+    "sigma": 0.5,
+    "repeat": 20,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_020_TSAI",
+    "sigma": 0.5,
+    "repeat": 20,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_021_PARK",
+    "sigma": 0.5,
+    "repeat": 21,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_021_TSAI",
+    "sigma": 0.5,
+    "repeat": 21,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_022_PARK",
+    "sigma": 0.5,
+    "repeat": 22,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_022_TSAI",
+    "sigma": 0.5,
+    "repeat": 22,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_023_PARK",
+    "sigma": 0.5,
+    "repeat": 23,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_023_TSAI",
+    "sigma": 0.5,
+    "repeat": 23,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_024_PARK",
+    "sigma": 0.5,
+    "repeat": 24,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_024_TSAI",
+    "sigma": 0.5,
+    "repeat": 24,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_025_PARK",
+    "sigma": 0.5,
+    "repeat": 25,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_025_TSAI",
+    "sigma": 0.5,
+    "repeat": 25,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_026_PARK",
+    "sigma": 0.5,
+    "repeat": 26,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_026_TSAI",
+    "sigma": 0.5,
+    "repeat": 26,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_027_PARK",
+    "sigma": 0.5,
+    "repeat": 27,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_027_TSAI",
+    "sigma": 0.5,
+    "repeat": 27,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_028_PARK",
+    "sigma": 0.5,
+    "repeat": 28,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_028_TSAI",
+    "sigma": 0.5,
+    "repeat": 28,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma0.5_029_PARK",
+    "sigma": 0.5,
+    "repeat": 29,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma0.5_029_TSAI",
+    "sigma": 0.5,
+    "repeat": 29,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_000_PARK",
+    "sigma": 1.0,
+    "repeat": 0,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_000_TSAI",
+    "sigma": 1.0,
+    "repeat": 0,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_001_PARK",
+    "sigma": 1.0,
+    "repeat": 1,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_001_TSAI",
+    "sigma": 1.0,
+    "repeat": 1,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_002_PARK",
+    "sigma": 1.0,
+    "repeat": 2,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_002_TSAI",
+    "sigma": 1.0,
+    "repeat": 2,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_003_PARK",
+    "sigma": 1.0,
+    "repeat": 3,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_003_TSAI",
+    "sigma": 1.0,
+    "repeat": 3,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_004_PARK",
+    "sigma": 1.0,
+    "repeat": 4,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_004_TSAI",
+    "sigma": 1.0,
+    "repeat": 4,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_005_PARK",
+    "sigma": 1.0,
+    "repeat": 5,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_005_TSAI",
+    "sigma": 1.0,
+    "repeat": 5,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_006_PARK",
+    "sigma": 1.0,
+    "repeat": 6,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_006_TSAI",
+    "sigma": 1.0,
+    "repeat": 6,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_007_PARK",
+    "sigma": 1.0,
+    "repeat": 7,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_007_TSAI",
+    "sigma": 1.0,
+    "repeat": 7,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_008_PARK",
+    "sigma": 1.0,
+    "repeat": 8,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_008_TSAI",
+    "sigma": 1.0,
+    "repeat": 8,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_009_PARK",
+    "sigma": 1.0,
+    "repeat": 9,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_009_TSAI",
+    "sigma": 1.0,
+    "repeat": 9,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_010_PARK",
+    "sigma": 1.0,
+    "repeat": 10,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_010_TSAI",
+    "sigma": 1.0,
+    "repeat": 10,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_011_PARK",
+    "sigma": 1.0,
+    "repeat": 11,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_011_TSAI",
+    "sigma": 1.0,
+    "repeat": 11,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_012_PARK",
+    "sigma": 1.0,
+    "repeat": 12,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_012_TSAI",
+    "sigma": 1.0,
+    "repeat": 12,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_013_PARK",
+    "sigma": 1.0,
+    "repeat": 13,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_013_TSAI",
+    "sigma": 1.0,
+    "repeat": 13,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_014_PARK",
+    "sigma": 1.0,
+    "repeat": 14,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_014_TSAI",
+    "sigma": 1.0,
+    "repeat": 14,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_015_PARK",
+    "sigma": 1.0,
+    "repeat": 15,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_015_TSAI",
+    "sigma": 1.0,
+    "repeat": 15,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_016_PARK",
+    "sigma": 1.0,
+    "repeat": 16,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_016_TSAI",
+    "sigma": 1.0,
+    "repeat": 16,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_017_PARK",
+    "sigma": 1.0,
+    "repeat": 17,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_017_TSAI",
+    "sigma": 1.0,
+    "repeat": 17,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_018_PARK",
+    "sigma": 1.0,
+    "repeat": 18,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_018_TSAI",
+    "sigma": 1.0,
+    "repeat": 18,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_019_PARK",
+    "sigma": 1.0,
+    "repeat": 19,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_019_TSAI",
+    "sigma": 1.0,
+    "repeat": 19,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_020_PARK",
+    "sigma": 1.0,
+    "repeat": 20,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_020_TSAI",
+    "sigma": 1.0,
+    "repeat": 20,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_021_PARK",
+    "sigma": 1.0,
+    "repeat": 21,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_021_TSAI",
+    "sigma": 1.0,
+    "repeat": 21,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_022_PARK",
+    "sigma": 1.0,
+    "repeat": 22,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_022_TSAI",
+    "sigma": 1.0,
+    "repeat": 22,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_023_PARK",
+    "sigma": 1.0,
+    "repeat": 23,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_023_TSAI",
+    "sigma": 1.0,
+    "repeat": 23,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_024_PARK",
+    "sigma": 1.0,
+    "repeat": 24,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_024_TSAI",
+    "sigma": 1.0,
+    "repeat": 24,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_025_PARK",
+    "sigma": 1.0,
+    "repeat": 25,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_025_TSAI",
+    "sigma": 1.0,
+    "repeat": 25,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_026_PARK",
+    "sigma": 1.0,
+    "repeat": 26,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_026_TSAI",
+    "sigma": 1.0,
+    "repeat": 26,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_027_PARK",
+    "sigma": 1.0,
+    "repeat": 27,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_027_TSAI",
+    "sigma": 1.0,
+    "repeat": 27,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_028_PARK",
+    "sigma": 1.0,
+    "repeat": 28,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_028_TSAI",
+    "sigma": 1.0,
+    "repeat": 28,
+    "method": "TSAI"
+  },
+  {
+    "trial_id": "sigma1_029_PARK",
+    "sigma": 1.0,
+    "repeat": 29,
+    "method": "PARK"
+  },
+  {
+    "trial_id": "sigma1_029_TSAI",
+    "sigma": 1.0,
+    "repeat": 29,
+    "method": "TSAI"
+  }
+]

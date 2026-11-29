@@ -1,0 +1,42 @@
+{
+  "targets": [
+    {
+      "source": "D:\\Research\\Robot-auto-calibration\\.venv\\M2_acceptance302_20261126",
+      "files": 1107,
+      "bytes": 19143658,
+      "status": "moved_to_draft_hash_verified_then_recycle_bin"
+    },
+    {
+      "source": "D:\\Research\\Robot-auto-calibration\\.venv\\M2_acceptance327_20261126",
+      "files": 1527,
+      "bytes": 32398800,
+      "status": "moved_to_draft_hash_verified_then_recycle_bin"
+    },
+    {
+      "source": "D:\\Research\\Robot-auto-calibration\\.venv\\trusted_baseline",
+      "files": 1104,
+      "bytes": 19135353,
+      "status": "moved_to_draft_hash_verified_then_recycle_bin"
+    },
+    {
+      "source": "D:\\Research\\Robot-auto-calibration\\.venv\\trusted_full",
+      "files": 1527,
+      "bytes": 32398784,
+      "status": "moved_to_draft_hash_verified_then_recycle_bin"
+    },
+    {
+      "source": "D:\\Research\\Robot-auto-calibration\\.venv\\trusted_full_final",
+      "files": 1527,
+      "bytes": 32398789,
+      "status": "moved_to_draft_hash_verified_then_recycle_bin"
+    },
+    {
+      "source": "D:\\Research\\Robot-auto-calibration\\.venv\\R2_full_20261126",
+      "files": 1104,
+      "bytes": 19135356,
+      "status": "moved_to_draft_hash_verified_then_recycle_bin"
+    }
+  ],
+  "bytes": 154610740,
+  "files": 7896
+}

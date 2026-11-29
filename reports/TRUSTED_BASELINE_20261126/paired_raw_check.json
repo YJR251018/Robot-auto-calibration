@@ -1,0 +1,25 @@
+{
+  "result": "PASS",
+  "checks": [
+    {
+      "repeat": 0,
+      "sigma": "0.3",
+      "raw_arrays_identical": true
+    },
+    {
+      "repeat": 0,
+      "sigma": "0.5",
+      "raw_arrays_identical": true
+    },
+    {
+      "repeat": 1,
+      "sigma": "0.3",
+      "raw_arrays_identical": true
+    },
+    {
+      "repeat": 1,
+      "sigma": "0.5",
+      "raw_arrays_identical": true
+    }
+  ]
+}

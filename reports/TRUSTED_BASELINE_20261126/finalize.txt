@@ -1,0 +1,109 @@
+{
+  "result": "FAIL",
+  "checks": {
+    "only_expected_existing_files_changed": true,
+    "no_existing_file_missing": true,
+    "head_unchanged": true,
+    "index_unchanged": true,
+    "user_deletions_preserved": true,
+    "W1_W7_preserved": true,
+    "links_valid": false,
+    "full_tests_pass": true,
+    "real_subprocess_faults_pass": true,
+    "mutations_and_controls_pass": true,
+    "legacy_and_smoke_replays_audits_pass": true,
+    "cross_process_and_raw_pairing_pass": true,
+    "frozen_source_matches": true
+  },
+  "protected_before": 17025,
+  "unchanged": 17021,
+  "changed": [
+    "src/handeye/active_experiments.py",
+    "src/handeye/active_sampling.py",
+    "src/handeye/active_verification.py",
+    "plans/progress.json"
+  ],
+  "missing": [],
+  "broken_links": [
+    {
+      "document": "plans\\TRUSTED_BASELINE_CONTINUE_20261126.md",
+      "target": "../reports/TRUSTED_BASELINE_20261126/final_validation.json"
+    }
+  ],
+  "tests": {
+    "baseline": {
+      "cases": 302,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 0
+    },
+    "red": {
+      "cases": 7,
+      "failures": 5,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 1
+    },
+    "r3_green": {
+      "cases": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 0
+    },
+    "persistence_green": {
+      "cases": 33,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 0
+    },
+    "audit_green": {
+      "cases": 40,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 0
+    },
+    "math": {
+      "cases": 130,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 0
+    },
+    "full": {
+      "cases": 325,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 0
+    },
+    "full_final": {
+      "cases": 327,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "exitcode": 0
+    }
+  },
+  "delivery": {
+    "result": "PASS",
+    "faults": 26,
+    "mutations": 19,
+    "controls": 1,
+    "smoke_rows": 144,
+    "smoke_paths": 24,
+    "smoke_attempts": 621,
+    "legacy_rows": 2160,
+    "legacy_paths": 360,
+    "legacy_attempts": 7742,
+    "max_numeric_delta": 5.81756864903582e-14
+  },
+  "source_snapshot": "source/",
+  "active_sampling_backup": "Reconstructed only the one changed exception-stage field in snapshot; verified exact pre-change SHA256.",
+  "root_readme": "Supplementary before/README.md captured before authorized navigation update; not in initial directory-only manifest.",
+  "independent_review": "R1 accepted in its scope; R2 and new trusted baseline pending",
+  "no_commit_or_upload": true
+}

@@ -1,0 +1,21 @@
+{
+  "trials": 300,
+  "independent_counts": {
+    "ok": 258,
+    "error": 42
+  },
+  "csv_counts": {
+    "ok": 258,
+    "error": 42
+  },
+  "run_status_claims": {
+    "success": 258,
+    "failed": 42,
+    "completed": 300,
+    "planned": 300
+  },
+  "independent_failure_rate": 0.14,
+  "csv_failure_rate": 0.14,
+  "mismatches": [],
+  "verdict": "CONSISTENT"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "failed",
+  "planned": 4,
+  "completed": 4,
+  "failure_stage": "summary",
+  "current": {
+    "repeat": 1,
+    "strategy": "random"
+  },
+  "current_trial": null,
+  "failed_trial": null,
+  "post_commit_error": null,
+  "persistence_errors": [],
+  "message": "challenge summary/0/RuntimeError"
+}

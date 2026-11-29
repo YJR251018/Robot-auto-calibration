@@ -1,0 +1,28 @@
+{
+  "result": "PASS",
+  "checks": {
+    "only_expected_existing_files_changed": true,
+    "no_existing_file_missing": true,
+    "head_unchanged": true,
+    "index_unchanged": true,
+    "user_deletions_preserved": true,
+    "W1_W7_preserved": true,
+    "links_valid": true,
+    "full_tests_pass": true,
+    "real_subprocess_faults_pass": true,
+    "mutations_and_controls_pass": true,
+    "legacy_and_smoke_replays_audits_pass": true,
+    "cross_process_and_raw_pairing_pass": true,
+    "frozen_source_matches": true
+  },
+  "protected": 17025,
+  "unchanged": 17021,
+  "changed": [
+    "src/handeye/active_experiments.py",
+    "src/handeye/active_sampling.py",
+    "src/handeye/active_verification.py",
+    "plans/progress.json"
+  ],
+  "frozen_files": 7610,
+  "standard_delivery": true
+}

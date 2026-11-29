@@ -1,0 +1,145 @@
+{
+  "cwd": "D:\\Research\\Robot-auto-calibration",
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONIOENCODING": "utf8",
+    "MPLCONFIGDIR": "D:\\Research\\Robot-auto-calibration\\.venv\\matplotlib-cache"
+  },
+  "commands": [
+    {
+      "stage": "red",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "tests/test_pixel_verification.py",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/M2_night_red_20261124",
+        "--junitxml=reports/M2_night_20261124/red.xml"
+      ],
+      "stdout_stderr": "reports/M2_night_20261124/red.txt",
+      "actual_exitcode": 1
+    },
+    {
+      "stage": "green",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "tests/test_pixel_verification.py",
+        "tests/test_pixel_experiments.py",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/M2_night_green_20261124",
+        "--junitxml=reports/M2_night_20261124/green.xml"
+      ],
+      "stdout_stderr": "reports/M2_night_20261124/green.txt",
+      "actual_exitcode": 1
+    },
+    {
+      "stage": "red_final",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "reports/M2_night_20261124/run_original_verifier_tests.py",
+        "tests/test_pixel_verification.py",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/M2_night_red_final_20261124",
+        "--junitxml=reports/M2_night_20261124/red_final.xml"
+      ],
+      "stdout_stderr": "reports/M2_night_20261124/red_final.txt",
+      "actual_exitcode": 1
+    },
+    {
+      "stage": "green_final",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "tests/test_pixel_verification.py",
+        "tests/test_pixel_experiments.py",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/M2_night_green_final_20261124",
+        "--junitxml=reports/M2_night_20261124/green_final.xml"
+      ],
+      "stdout_stderr": "reports/M2_night_20261124/green_final.txt",
+      "actual_exitcode": 0
+    },
+    {
+      "stage": "full",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/M2_night_full_20261124",
+        "--junitxml=reports/M2_night_20261124/full.xml"
+      ],
+      "stdout_stderr": "reports/M2_night_20261124/full.txt",
+      "actual_exitcode": 0
+    },
+    {
+      "stage": "smoke",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/run_pixels.py",
+        "--config",
+        "configs/w3_pixels_smoke.json",
+        "--output",
+        "experiments/M2_night_pixels_smoke_20261124"
+      ],
+      "stdout_stderr": "reports/M2_night_20261124/smoke.txt",
+      "actual_exitcode": 0
+    },
+    {
+      "stage": "smoke_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_pixels.py",
+        "--run",
+        "experiments/M2_night_pixels_smoke_20261124",
+        "--report",
+        "reports/M2_night_20261124/smoke_replay.json"
+      ],
+      "stdout_stderr": "reports/M2_night_20261124/smoke_replay.txt",
+      "actual_exitcode": 0
+    },
+    {
+      "stage": "W3_formal_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_pixels.py",
+        "--run",
+        "experiments/W3_pixels_20261123",
+        "--report",
+        "reports/M2_night_20261124/W3_formal_replay.json"
+      ],
+      "stdout_stderr": "reports/M2_night_20261124/W3_formal_replay.txt",
+      "actual_exitcode": 0
+    }
+  ]
+}

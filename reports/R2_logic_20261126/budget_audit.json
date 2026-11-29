@@ -1,0 +1,54 @@
+{
+  "result": "PASS",
+  "runs": [
+    {
+      "run": "W4_active_20261123",
+      "rows": 720,
+      "paths": 120,
+      "attempts": 2830,
+      "success": 624,
+      "failed": 96
+    },
+    {
+      "run": "W5_margin0_20261123",
+      "rows": 360,
+      "paths": 60,
+      "attempts": 1213,
+      "success": 312,
+      "failed": 48
+    },
+    {
+      "run": "W5_margin48_20261123",
+      "rows": 360,
+      "paths": 60,
+      "attempts": 1209,
+      "success": 312,
+      "failed": 48
+    },
+    {
+      "run": "W5_scene2_20261123",
+      "rows": 360,
+      "paths": 60,
+      "attempts": 1206,
+      "success": 312,
+      "failed": 48
+    },
+    {
+      "run": "W5_pixel05_20261123",
+      "rows": 360,
+      "paths": 60,
+      "attempts": 1284,
+      "success": 312,
+      "failed": 48
+    },
+    {
+      "run": "R2_active_smoke_20261126",
+      "rows": 48,
+      "paths": 8,
+      "attempts": 211,
+      "success": 48,
+      "failed": 0
+    }
+  ],
+  "note": "Standard-library parsing/counts/mean/sample-SD; no evaluate_path or active_summary imported. Replays are not independent samples."
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="5" time="3.471" timestamp="2026-11-23T22:53:12.693152+08:00" hostname="Legion-Y7000p"><testcase classname="tests.test_active_sampling" name="test_common_initialization_failed_attempts_count_and_no_truth_interface" time="0.041" /><testcase classname="tests.test_active_sampling" name="test_noiseless_paths_common_initialization_and_unique_attempts" time="2.228" /><testcase classname="tests.test_active_sampling" name="test_future_observation_change_cannot_change_earlier_decision" time="0.521" /><testcase classname="tests.test_active_sampling" name="test_choice_depends_on_estimate_without_future_observation" time="0.054" /><testcase classname="tests.test_active_sampling" name="test_unexpected_acquisition_persists_current_attempt" time="0.041"><failure message="assert (0 == 1)&#10; +  where 0 = len([])">def test_unexpected_acquisition_persists_current_attempt():
+        data=generate_dataset(35,seed=15); saved=[]
+        def observer(i): raise NameError('W4 unexpected observer')
+        with pytest.raises(NameError):
+            run_active_path(data.t_b_g,observer,strategy='random',seed=1,camera=Camera(),on_event=saved.append)
+&gt;       assert len(saved)==1 and saved[0]['candidate_id']==0
+E       assert (0 == 1)
+E        +  where 0 = len([])
+
+tests\test_active_sampling.py:63: AssertionError</failure></testcase></testsuite></testsuites>

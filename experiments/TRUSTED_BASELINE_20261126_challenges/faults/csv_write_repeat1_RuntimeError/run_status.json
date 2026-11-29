@@ -1,0 +1,39 @@
+{
+  "status": "failed",
+  "planned": 4,
+  "completed": 2,
+  "failure_stage": "csv_write",
+  "current": {
+    "repeat": 1,
+    "strategy": "random"
+  },
+  "current_trial": {
+    "trial_id": "random_001_B12_PARK",
+    "repeat": 1,
+    "strategy": "random",
+    "budget": 12,
+    "method": "PARK"
+  },
+  "failed_trial": {
+    "trial_id": "random_001_B12_PARK",
+    "repeat": 1,
+    "strategy": "random",
+    "budget": 12,
+    "method": "PARK",
+    "stage": "csv_write",
+    "committed": false,
+    "error": {
+      "type": "RuntimeError",
+      "message": "challenge csv_write_repeat1_RuntimeError"
+    },
+    "rotation_error_deg": "",
+    "translation_error_mm": "",
+    "point_rmse_mm": "",
+    "point_max_mm": "",
+    "closure_rotation_rmse_deg": "",
+    "closure_translation_rmse_mm": ""
+  },
+  "post_commit_error": null,
+  "persistence_errors": [],
+  "message": "challenge csv_write_repeat1_RuntimeError"
+}

@@ -1,0 +1,16 @@
+{
+  "mode": "compose",
+  "status": "internal_protocol_draft_delivered",
+  "date": "2026-11-24",
+  "foundation_score": 8.0,
+  "internal_draft_score": 8.625,
+  "draft": "../../INIT_BIAS_PROTOCOL_DRAFT_20261124.md",
+  "formal_protocol_frozen": false,
+  "implementation_started": false,
+  "new_experiment_run": false,
+  "independent_code_review": "pending",
+  "technical_debts": [
+    "Expand and hash full configuration before freeze",
+    "Freeze secondary inference rules if confidence intervals are added"
+  ]
+}

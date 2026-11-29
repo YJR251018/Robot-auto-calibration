@@ -1,0 +1,15 @@
+{
+  "status": "failed",
+  "planned": 4,
+  "completed": 2,
+  "failure_stage": "planning",
+  "current": {
+    "repeat": 1,
+    "strategy": "random",
+    "attempts_used": 8,
+    "next_attempt": 9,
+    "candidate_id": null,
+    "path_file": "paths/random_001.jsonl"
+  },
+  "message": "R2 evidence: planning failed on repeat 1 before acquisition 9"
+}

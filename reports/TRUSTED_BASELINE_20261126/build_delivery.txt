@@ -1,0 +1,13 @@
+{
+  "result": "PASS",
+  "faults": 26,
+  "mutations": 19,
+  "controls": 1,
+  "smoke_rows": 144,
+  "smoke_paths": 24,
+  "smoke_attempts": 621,
+  "legacy_rows": 2160,
+  "legacy_paths": 360,
+  "legacy_attempts": 7742,
+  "max_numeric_delta": 5.81756864903582e-14
+}

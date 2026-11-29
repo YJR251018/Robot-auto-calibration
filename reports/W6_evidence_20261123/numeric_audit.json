@@ -1,0 +1,27 @@
+{
+  "result": "PASS",
+  "independent_process_comparisons": {
+    "W3_pixels_smoke_20261123": {
+      "result": "PASS",
+      "identical_evaluation_trials": 20
+    },
+    "W4_active_smoke_20261123": {
+      "result": "PASS",
+      "identical_evaluation_trials": 48
+    }
+  },
+  "independent_numeric_audits": {
+    "W3_pixels_20261123": {
+      "checked_successful_metrics": 258,
+      "max_rmse_difference_mm": 8.881784197001252e-16,
+      "checked_pnp_residuals": 2973,
+      "max_reprojection_rmse_difference_px": 8.440812895277088e-14
+    },
+    "W4_active_20261123": {
+      "checked_successful_metrics": 624,
+      "max_rmse_difference_mm": 8.881784197001252e-16,
+      "checked_pnp_residuals": 0,
+      "max_reprojection_rmse_difference_px": 0.0
+    }
+  }
+}

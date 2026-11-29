@@ -1,0 +1,5 @@
+{
+  "stage": "csv_write",
+  "repeat": 1,
+  "exception": "KeyboardInterrupt"
+}

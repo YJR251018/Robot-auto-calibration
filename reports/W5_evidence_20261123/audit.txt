@@ -1,0 +1,177 @@
+{
+  "result": "PASS",
+  "variants": {
+    "margin0": {
+      "status": "complete",
+      "planned": 360,
+      "completed": 360,
+      "success": 312,
+      "failed": 48,
+      "trajectories": 60
+    },
+    "margin48": {
+      "status": "complete",
+      "planned": 360,
+      "completed": 360,
+      "success": 312,
+      "failed": 48,
+      "trajectories": 60
+    },
+    "scene2": {
+      "status": "complete",
+      "planned": 360,
+      "completed": 360,
+      "success": 312,
+      "failed": 48,
+      "trajectories": 60
+    },
+    "pixel05": {
+      "status": "complete",
+      "planned": 360,
+      "completed": 360,
+      "success": 312,
+      "failed": 48,
+      "trajectories": 60
+    }
+  },
+  "data_checks": {
+    "margin0": "all30shared_arrays_passed",
+    "margin48": "all30shared_arrays_passed",
+    "scene2": "all30equivariance_relations_passed",
+    "pixel05": "all30shared_arrays_passed"
+  },
+  "planned_evaluation_trials": 1440,
+  "completed": 1440,
+  "succeeded": 1248,
+  "failed": 192
+}
+[
+  {
+    "variant": "margin0",
+    "strategy": "visibility_coverage",
+    "paired_success": 26,
+    "total": 30,
+    "base_failed": 4,
+    "variant_failed": 4,
+    "mean_delta_mm": 0.07186564836457222,
+    "ci95_mm": [
+      0.029132470997079482,
+      0.13011036474660062
+    ],
+    "variant_mean_rmse_mm": 0.9729104039496664,
+    "mean_attempts_all": 27.066666666666666,
+    "worse_in_pairs": 16
+  },
+  {
+    "variant": "margin0",
+    "strategy": "feedback",
+    "paired_success": 26,
+    "total": 30,
+    "base_failed": 4,
+    "variant_failed": 4,
+    "mean_delta_mm": 0.0016581538616121448,
+    "ci95_mm": [
+      0.0,
+      0.004974461584836434
+    ],
+    "variant_mean_rmse_mm": 1.1918274932097945,
+    "mean_attempts_all": 13.366666666666667,
+    "worse_in_pairs": 1
+  },
+  {
+    "variant": "margin48",
+    "strategy": "visibility_coverage",
+    "paired_success": 26,
+    "total": 30,
+    "base_failed": 4,
+    "variant_failed": 4,
+    "mean_delta_mm": 0.15375221152488816,
+    "ci95_mm": [
+      0.06683294566257668,
+      0.23947903228886297
+    ],
+    "variant_mean_rmse_mm": 1.0547969671099824,
+    "mean_attempts_all": 27.066666666666666,
+    "worse_in_pairs": 19
+  },
+  {
+    "variant": "margin48",
+    "strategy": "feedback",
+    "paired_success": 26,
+    "total": 30,
+    "base_failed": 4,
+    "variant_failed": 4,
+    "mean_delta_mm": 0.08713711043063702,
+    "ci95_mm": [
+      -0.07662395265279676,
+      0.2901620202771269
+    ],
+    "variant_mean_rmse_mm": 1.2773064497788196,
+    "mean_attempts_all": 13.233333333333333,
+    "worse_in_pairs": 6
+  },
+  {
+    "variant": "scene2",
+    "strategy": "visibility_coverage",
+    "paired_success": 26,
+    "total": 30,
+    "base_failed": 4,
+    "variant_failed": 4,
+    "mean_delta_mm": -5.173425790325417e-14,
+    "ci95_mm": [
+      -1.7858855420135236e-13,
+      7.685321396371916e-14
+    ],
+    "variant_mean_rmse_mm": 0.9010447555850424,
+    "mean_attempts_all": 27.066666666666666,
+    "worse_in_pairs": 0
+  },
+  {
+    "variant": "scene2",
+    "strategy": "feedback",
+    "paired_success": 26,
+    "total": 30,
+    "base_failed": 4,
+    "variant_failed": 4,
+    "mean_delta_mm": -1.1482268127757869e-14,
+    "ci95_mm": [
+      -8.905803445130162e-14,
+      7.128315032262481e-14
+    ],
+    "variant_mean_rmse_mm": 1.190169339348171,
+    "mean_attempts_all": 13.133333333333333,
+    "worse_in_pairs": 0
+  },
+  {
+    "variant": "pixel05",
+    "strategy": "visibility_coverage",
+    "paired_success": 26,
+    "total": 30,
+    "base_failed": 4,
+    "variant_failed": 4,
+    "mean_delta_mm": 0.6808095313213879,
+    "ci95_mm": [
+      0.5479509818992657,
+      0.8277539172398753
+    ],
+    "variant_mean_rmse_mm": 1.581854286906482,
+    "mean_attempts_all": 27.066666666666666,
+    "worse_in_pairs": 26
+  },
+  {
+    "variant": "pixel05",
+    "strategy": "feedback",
+    "paired_success": 26,
+    "total": 30,
+    "base_failed": 4,
+    "variant_failed": 4,
+    "mean_delta_mm": 0.7655342566937898,
+    "ci95_mm": [
+      0.5650443395672918,
+      0.9896164496445611
+    ],
+    "variant_mean_rmse_mm": 1.9557035960419724,
+    "mean_attempts_all": 15.733333333333333,
+    "worse_in_pairs": 23
+  }
+]

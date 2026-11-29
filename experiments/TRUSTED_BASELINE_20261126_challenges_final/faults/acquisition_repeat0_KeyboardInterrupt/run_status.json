@@ -1,0 +1,15 @@
+{
+  "status": "failed",
+  "planned": 4,
+  "completed": 0,
+  "failure_stage": "acquisition",
+  "current": {
+    "repeat": 0,
+    "strategy": "random"
+  },
+  "current_trial": null,
+  "failed_trial": null,
+  "post_commit_error": null,
+  "persistence_errors": [],
+  "message": "challenge acquisition/0/KeyboardInterrupt"
+}

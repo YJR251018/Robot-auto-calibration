@@ -1,0 +1,77 @@
+{
+  "base": {
+    "repeats": 30,
+    "candidate_count": 120,
+    "sample_count": 20,
+    "holdout_count": 20,
+    "seed_start": 810000,
+    "noise_seed": 820000,
+    "selection_seed": 830000,
+    "holdout_seed": 840000,
+    "pixel_sigmas": [
+      0.0,
+      0.1,
+      0.3,
+      0.5,
+      1.0
+    ],
+    "methods": [
+      "PARK",
+      "TSAI"
+    ],
+    "camera": {
+      "width": 1280,
+      "height": 960,
+      "fx": 900.0,
+      "fy": 900.0,
+      "cx": 640.0,
+      "cy": 480.0,
+      "margin": 16.0,
+      "depth_epsilon": 1e-06
+    },
+    "policy": {
+      "ambiguity_gap_px": 0.01,
+      "max_rmse_px": 3.0,
+      "duplicate_rotation_rad": 1e-05,
+      "duplicate_translation_m": 1e-06
+    },
+    "scene": {
+      "handeye_rotvec_rad": [
+        0.4,
+        0.2,
+        -0.25
+      ],
+      "handeye_translation_m": [
+        0.08,
+        -0.04,
+        0.12
+      ],
+      "target_rotvec_rad": [
+        0.1,
+        -0.2,
+        0.05
+      ],
+      "target_translation_m": [
+        0.45,
+        0.15,
+        0.5
+      ]
+    }
+  },
+  "budgets": [
+    12,
+    20,
+    30
+  ],
+  "strategies": [
+    "visibility_coverage",
+    "feedback"
+  ],
+  "initial_count": 8,
+  "pixel_sigma": 0.3,
+  "prediction_margin": 16.0,
+  "stable_updates": 3,
+  "stop_min_accepted": 8,
+  "stop_rotation_rad": 0.0017453292519943296,
+  "stop_translation_m": 0.001
+}

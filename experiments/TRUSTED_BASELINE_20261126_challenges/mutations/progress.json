@@ -1,0 +1,287 @@
+[
+  {
+    "case_id": "planned",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 运行计数与配置/重放不同",
+      "independent_audit": "ValueError: planned计数错误"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/planned"
+  },
+  {
+    "case_id": "success",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 运行计数与配置/重放不同",
+      "independent_audit": "ValueError: success计数错误"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/success"
+  },
+  {
+    "case_id": "trajectories",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 运行计数与配置/重放不同",
+      "independent_audit": "ValueError: trajectories计数错误"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/trajectories"
+  },
+  {
+    "case_id": "coordinated_counts",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 运行计数与配置/重放不同",
+      "independent_audit": "ValueError: planned计数错误"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/coordinated_counts"
+  },
+  {
+    "case_id": "missing_row",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 评价CSV缺失、重复或重放不同",
+      "independent_audit": "ValueError: completed与CSV不同"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/missing_row"
+  },
+  {
+    "case_id": "duplicate_id",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 评价CSV缺失、重复或重放不同",
+      "independent_audit": "ValueError: 重复trial_id"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/duplicate_id"
+  },
+  {
+    "case_id": "method_label",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 评价CSV缺失、重复或重放不同",
+      "independent_audit": "ValueError: 试次字段错配"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/method_label"
+  },
+  {
+    "case_id": "attempts_used",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 评价CSV缺失、重复或重放不同",
+      "independent_audit": "ValueError: attempts_used预算/分母错误"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/attempts_used"
+  },
+  {
+    "case_id": "accepted",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 评价CSV缺失、重复或重放不同",
+      "independent_audit": "ValueError: accepted预算/分母错误"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/accepted"
+  },
+  {
+    "case_id": "diagnostic_as_acquisition",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 顺序决策/观测/评分重放不同",
+      "independent_audit": "ValueError: 完整路径含规划失败/未知诊断"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/diagnostic_as_acquisition"
+  },
+  {
+    "case_id": "missing_estimate",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "FileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\Research\\\\Robot-auto-calibration\\\\experiments\\\\TRUSTED_BASELINE_20261126_challenges\\\\mutations\\\\missing_estimate\\\\estimates\\\\random_000_B12_PARK.json'",
+      "independent_audit": "FileNotFoundError: [Errno 2] No such file or directory: 'D:\\\\Research\\\\Robot-auto-calibration\\\\experiments\\\\TRUSTED_BASELINE_20261126_challenges\\\\mutations\\\\missing_estimate\\\\estimates\\\\random_000_B12_PARK.json'"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/missing_estimate"
+  },
+  {
+    "case_id": "failure_zero",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 评价CSV缺失、重复或重放不同",
+      "independent_audit": "ValueError: 失败状态不符合观测/求解"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/failure_zero"
+  },
+  {
+    "case_id": "fabricated_failure",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 评价CSV缺失、重复或重放不同",
+      "independent_audit": "ValueError: 失败状态不符合观测/求解"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/fabricated_failure"
+  },
+  {
+    "case_id": "estimate_matrix",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 估计重放不同",
+      "independent_audit": "ValueError: 成功估计不符合观测"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/estimate_matrix"
+  },
+  {
+    "case_id": "summary_mean",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 分预算统计不同",
+      "independent_audit": "ValueError: point_rmse_mm_mean不一致"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/summary_mean"
+  },
+  {
+    "case_id": "summary_sd",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 分预算统计不同",
+      "independent_audit": "ValueError: point_rmse_mm_std不一致"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/summary_sd"
+  },
+  {
+    "case_id": "partial_as_complete",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 评价CSV缺失、重复或重放不同",
+      "independent_audit": "ValueError: 评价计划行缺失/错序"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/partial_as_complete"
+  },
+  {
+    "case_id": "unknown_schema",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 未知记录版本",
+      "independent_audit": "ValueError: 未知schema"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/unknown_schema"
+  },
+  {
+    "case_id": "byte_hash",
+    "kind": "mutation",
+    "expected": "reject",
+    "rejected": {
+      "replay": true,
+      "independent_audit": true
+    },
+    "reasons": {
+      "replay": "ValueError: 产物哈希不同",
+      "independent_audit": "ValueError: 产物哈希不同"
+    },
+    "verdict": "PASS",
+    "artifact": "experiments/TRUSTED_BASELINE_20261126_challenges/mutations/byte_hash"
+  }
+]

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "D:\Research\Robot-auto-calibration\scripts\run_validation_suite.py", line 52, in fault_child
+    try: active.run_active(config,folder)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\src\handeye\active_experiments.py", line 190, in run_active
+    stage='summary'; summary=active_summary(rows)
+                             ^^^^^^^^^^^^^^^^^^^^
+  File "D:\Research\Robot-auto-calibration\scripts\run_validation_suite.py", line 49, in inject
+    raise exception(f'challenge {stage}/{position}/{exception_name}')
+RuntimeError: challenge summary/0/RuntimeError

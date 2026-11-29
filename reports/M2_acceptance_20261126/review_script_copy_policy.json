@@ -1,0 +1,14 @@
+{
+  "independent_recompute": "Exact bytes copied; output naturally writes beside this copy.",
+  "independent_copy_identical": true,
+  "tamper_only_change": {
+    "before": "dir=ROOT / 'reports/M2_independent_claude'",
+    "after": "dir=ROOT / 'reports/M2_acceptance_20261126/tamper_workspace'"
+  },
+  "original_hashes": {
+    "independent_recompute.py": "96f007bc4caa10063f3f8331adcd5ed15785422d4f8b01be6b0ae0902e2e9c3b",
+    "independent_recompute_report.json": "df5cdb43038f4e1efbf4234f142281ac57ee483f05864cda808c14de67c5f62a",
+    "tamper_tests.py": "41df63dd5a2446f0f3aaa4065414a693454f63d78e4620fc01a3d9abd780067c",
+    "tamper_test_report.json": "dea827ea2d25284ebe85f0e74aa7edd58e130eb60c3e83880cf03c40ecab8d2b"
+  }
+}

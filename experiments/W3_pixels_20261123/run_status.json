@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "planned": 300,
+  "completed": 300,
+  "success": 258,
+  "failed": 42,
+  "pnp_frames": 3000,
+  "pnp_failed": 27,
+  "baseline_passed": true
+}

@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "eligible_for_performance_analysis": true,
+  "schema": "legacy",
+  "rows": 360,
+  "paths": 60,
+  "actual_attempts": 1206,
+  "diagnostic_events": 0,
+  "max_metric_delta": 5.81756864903582e-14,
+  "uncommitted_estimates": [],
+  "independent_scope": "counts/prefixes/statistics/homogeneous-point metrics; shared calibration; PnP branches and scoring require trajectory replay"
+}

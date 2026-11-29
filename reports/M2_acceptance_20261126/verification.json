@@ -1,0 +1,29 @@
+{
+  "jobs_passed": true,
+  "tests": {
+    "historical_302": {
+      "cases": 302,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 74.112
+    },
+    "current_327": {
+      "cases": 327,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": 116.714
+    }
+  },
+  "historical_302_case_ids_identical": true,
+  "original_files": 25190,
+  "changed": [],
+  "missing": [],
+  "head_unchanged": true,
+  "index_unchanged": true,
+  "w3_status_counts": {
+    "ok": 258,
+    "error": 42
+  }
+}

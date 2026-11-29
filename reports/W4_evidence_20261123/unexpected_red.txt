@@ -1,0 +1,17 @@
+....F                                                                    [100%]
+================================== FAILURES ===================================
+____________ test_unexpected_acquisition_persists_current_attempt _____________
+
+    def test_unexpected_acquisition_persists_current_attempt():
+        data=generate_dataset(35,seed=15); saved=[]
+        def observer(i): raise NameError('W4 unexpected observer')
+        with pytest.raises(NameError):
+            run_active_path(data.t_b_g,observer,strategy='random',seed=1,camera=Camera(),on_event=saved.append)
+>       assert len(saved)==1 and saved[0]['candidate_id']==0
+E       assert (0 == 1)
+E        +  where 0 = len([])
+
+tests\test_active_sampling.py:63: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_active_sampling.py::test_unexpected_acquisition_persists_current_attempt
+1 failed, 4 passed in 3.47s

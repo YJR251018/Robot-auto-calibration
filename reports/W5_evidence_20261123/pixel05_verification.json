@@ -1,0 +1,8 @@
+{
+  "result": "PASS",
+  "evaluation_trials": 360,
+  "replayed_successes": 312,
+  "replayed_trajectories": 60,
+  "replayed_attempts": 1284,
+  "note": "重放全部路径而非只重算末次估计；未增加独立样本数"
+}

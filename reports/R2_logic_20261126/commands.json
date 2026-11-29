@@ -1,0 +1,203 @@
+{
+  "cwd": "D:\\Research\\Robot-auto-calibration",
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONIOENCODING": "utf8",
+    "MPLCONFIGDIR": "D:\\Research\\Robot-auto-calibration\\.venv\\matplotlib-cache"
+  },
+  "commands": [
+    {
+      "stage": "red",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "tests/test_planning_failures.py",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/R2_red_20261126",
+        "--junitxml=reports/R2_logic_20261126/red.xml"
+      ],
+      "actual_exitcode": 1,
+      "log": "reports/R2_logic_20261126/red.txt"
+    },
+    {
+      "stage": "green",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "tests/test_planning_failures.py",
+        "tests/test_active_sampling.py",
+        "tests/test_active_experiments.py",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/R2_green_20261126",
+        "--junitxml=reports/R2_logic_20261126/green.xml"
+      ],
+      "actual_exitcode": 0,
+      "log": "reports/R2_logic_20261126/green.txt"
+    },
+    {
+      "stage": "full",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--basetemp=.venv/R2_full_20261126",
+        "--junitxml=reports/R2_logic_20261126/full.xml"
+      ],
+      "actual_exitcode": 0,
+      "log": "reports/R2_logic_20261126/full.txt"
+    },
+    {
+      "stage": "fault_run",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "reports/R2_logic_20261126/run_fault_probe.py"
+      ],
+      "actual_exitcode": 1,
+      "log": "reports/R2_logic_20261126/fault_run.txt"
+    },
+    {
+      "stage": "fault_check",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "reports/R2_logic_20261126/check_fault_and_requirements.py"
+      ],
+      "actual_exitcode": 0,
+      "log": "reports/R2_logic_20261126/fault_check.txt"
+    },
+    {
+      "stage": "smoke",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/run_active.py",
+        "--config",
+        "configs/w4_active_smoke.json",
+        "--output",
+        "experiments/R2_active_smoke_20261126"
+      ],
+      "actual_exitcode": 0,
+      "log": "reports/R2_logic_20261126/smoke.txt"
+    },
+    {
+      "stage": "budget_audit",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "reports/R2_logic_20261126/audit_budgets.py"
+      ],
+      "actual_exitcode": 0,
+      "log": "reports/R2_logic_20261126/budget_audit.txt"
+    },
+    {
+      "stage": "W4_formal_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/W4_active_20261123",
+        "--report",
+        "reports/R2_logic_20261126/W4_formal_replay.json"
+      ],
+      "actual_exitcode": 0,
+      "log": "reports/R2_logic_20261126/W4_formal_replay.txt"
+    },
+    {
+      "stage": "W5_margin0_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/W5_margin0_20261123",
+        "--report",
+        "reports/R2_logic_20261126/W5_margin0_replay.json"
+      ],
+      "actual_exitcode": 0,
+      "log": "reports/R2_logic_20261126/W5_margin0_replay.txt"
+    },
+    {
+      "stage": "W5_margin48_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/W5_margin48_20261123",
+        "--report",
+        "reports/R2_logic_20261126/W5_margin48_replay.json"
+      ],
+      "actual_exitcode": 0,
+      "log": "reports/R2_logic_20261126/W5_margin48_replay.txt"
+    },
+    {
+      "stage": "W5_scene2_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/W5_scene2_20261123",
+        "--report",
+        "reports/R2_logic_20261126/W5_scene2_replay.json"
+      ],
+      "actual_exitcode": 0,
+      "log": "reports/R2_logic_20261126/W5_scene2_replay.txt"
+    },
+    {
+      "stage": "W5_pixel05_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/W5_pixel05_20261123",
+        "--report",
+        "reports/R2_logic_20261126/W5_pixel05_replay.json"
+      ],
+      "actual_exitcode": 0,
+      "log": "reports/R2_logic_20261126/W5_pixel05_replay.txt"
+    },
+    {
+      "stage": "smoke_replay",
+      "argv": [
+        ".venv/Scripts/python.exe",
+        "-W",
+        "error",
+        "scripts/verify_active.py",
+        "--run",
+        "experiments/R2_active_smoke_20261126",
+        "--report",
+        "reports/R2_logic_20261126/smoke_replay.json"
+      ],
+      "actual_exitcode": 0,
+      "log": "reports/R2_logic_20261126/smoke_replay.txt"
+    }
+  ]
+}

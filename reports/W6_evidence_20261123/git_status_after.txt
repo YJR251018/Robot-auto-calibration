@@ -1,0 +1,58 @@
+## feat/m2-sampling-20261123...origin/feat/m2-sampling-20261123
+ M AGENTS.md
+ M README.md
+ M docs/PROJECT_SPEC.md
+ M docs/README.md
+ M experiments/README.md
+ M plans/README.md
+ M plans/WEEK_PLAN_20261123.md
+ M plans/progress.json
+ M reports/README.md
+ M src/README.md
+?? configs/w3_pixels_smoke.json
+?? configs/w3_pixels_v0_1.json
+?? configs/w4_active_smoke.json
+?? configs/w4_active_v0_1.json
+?? configs/w5_margin0.json
+?? configs/w5_margin48.json
+?? configs/w5_pixel05.json
+?? configs/w5_scene2.json
+?? docs/W3_W4_learning_guide.md
+?? docs/week_learning_path.md
+?? experiments/W3_pixels_20261123/
+?? experiments/W3_pixels_smoke_20261123/
+?? experiments/W3_pixels_smoke_20261123_b/
+?? experiments/W4_active_20261123/
+?? experiments/W4_active_smoke_20261123/
+?? experiments/W4_active_smoke_20261123_b/
+?? experiments/W5_margin0_20261123/
+?? experiments/W5_margin48_20261123/
+?? experiments/W5_pixel05_20261123/
+?? experiments/W5_scene2_20261123/
+?? reports/W3_development_report_20261123.md
+?? reports/W3_evidence_20261123/
+?? reports/W3_protocol_20261123.md
+?? reports/W4_development_report_20261123.md
+?? reports/W4_evidence_20261123/
+?? reports/W4_protocol_20261123.md
+?? reports/W5_development_report_20261123.md
+?? reports/W5_evidence_20261123/
+?? reports/W5_protocol_20261123.md
+?? reports/W6_evidence_20261123/
+?? reports/W6_reproducibility_report_20261123.md
+?? reports/W6_review_request_20261123.md
+?? reports/week_report_20261123_20261129.md
+?? scripts/run_active.py
+?? scripts/run_pixels.py
+?? scripts/verify_active.py
+?? scripts/verify_pixels.py
+?? src/handeye/active_experiments.py
+?? src/handeye/active_sampling.py
+?? src/handeye/active_verification.py
+?? src/handeye/pixel_experiments.py
+?? src/handeye/pixel_verification.py
+?? src/handeye/pnp.py
+?? tests/test_active_experiments.py
+?? tests/test_active_sampling.py
+?? tests/test_pixel_experiments.py
+?? tests/test_pnp.py

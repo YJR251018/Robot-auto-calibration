@@ -1,0 +1,19 @@
+{
+  "R1_to_R2": {
+    "removed": [],
+    "added_count": 22,
+    "added_by_class": {
+      "tests.test_planning_failures": 22
+    }
+  },
+  "R2_to_trusted": {
+    "removed": [],
+    "added_count": 25,
+    "added_by_class": {
+      "tests.test_active_persistence": 8,
+      "tests.test_trusted_math": 7,
+      "tests.test_run_audit": 5,
+      "tests.test_active_verification": 5
+    }
+  }
+}

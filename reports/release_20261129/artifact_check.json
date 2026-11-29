@@ -1,0 +1,202 @@
+{
+  "runs": [
+    {
+      "run": "M1_my_reproduction",
+      "files": 1271,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "M1_review_fix_smoke_20261119",
+      "files": 71,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "M1_review_quick",
+      "files": 101,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "M1_v0_1",
+      "files": 1271,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "M1_v0_1_reproduction",
+      "files": 1271,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "M2_night_pixels_smoke_20261124",
+      "files": 48,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "M2_pool120_20261123",
+      "files": 2208,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "M2_robot_noise_20261123",
+      "files": 2208,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "M2_sampling_20261123",
+      "files": 2208,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "M2_scene2_20261123",
+      "files": 2208,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "M2_smoke_20261123_a",
+      "files": 164,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "M2_smoke_20261123_b",
+      "files": 164,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "R2_active_smoke_20261126",
+      "files": 80,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "TRUSTED_BASELINE_20261126_cross_process",
+      "files": 81,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "TRUSTED_BASELINE_20261126_sigma0.1",
+      "files": 81,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "TRUSTED_BASELINE_20261126_sigma0.3",
+      "files": 81,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "TRUSTED_BASELINE_20261126_sigma0.5",
+      "files": 81,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "W2_projection_20261123",
+      "files": 74,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "W3_pixels_20261123",
+      "files": 454,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "W3_pixels_smoke_20261123",
+      "files": 48,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "W3_pixels_smoke_20261123_b",
+      "files": 48,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "W4_active_20261123",
+      "files": 908,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "W4_active_smoke_20261123",
+      "files": 80,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "W4_active_smoke_20261123_b",
+      "files": 80,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "W5_margin0_20261123",
+      "files": 476,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "W5_margin48_20261123",
+      "files": 476,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "W5_pixel05_20261123",
+      "files": 476,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    },
+    {
+      "run": "W5_scene2_20261123",
+      "files": 476,
+      "mismatches": [],
+      "extra": [],
+      "missing": []
+    }
+  ],
+  "algorithm_test_config_changes": [],
+  "result": "PASS"
+}

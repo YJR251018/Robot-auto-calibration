@@ -1,0 +1,2 @@
+trial_id,condition,strategy,method,repeat,n_samples,budget,attempts_used,accepted,acquisition_failures,planning_evaluations,termination,status,failure_stage,message,rotation_error_deg,translation_error_mm,point_rmse_mm,point_max_mm,closure_rotation_rmse_deg,closure_translation_rmse_mm
+random_000_B12_PARK,budget12,random,PARK,0,6,12,12,6,6,442,checkpoint,ok,,,0.14425300853984147,2.965350219559939,2.4425233916757785,3.3432658044582766,0.1442530085398403,2.436208062092313

@@ -1,0 +1,59 @@
+{
+  "repeats": 30,
+  "candidate_count": 120,
+  "sample_count": 20,
+  "holdout_count": 20,
+  "seed_start": 610000,
+  "noise_seed": 620000,
+  "selection_seed": 630000,
+  "holdout_seed": 640000,
+  "pixel_sigmas": [
+    0.0,
+    0.1,
+    0.3,
+    0.5,
+    1.0
+  ],
+  "methods": [
+    "PARK",
+    "TSAI"
+  ],
+  "camera": {
+    "width": 1280,
+    "height": 960,
+    "fx": 900.0,
+    "fy": 900.0,
+    "cx": 640.0,
+    "cy": 480.0,
+    "margin": 16.0,
+    "depth_epsilon": 1e-06
+  },
+  "policy": {
+    "ambiguity_gap_px": 0.01,
+    "max_rmse_px": 3.0,
+    "duplicate_rotation_rad": 1e-05,
+    "duplicate_translation_m": 1e-06
+  },
+  "scene": {
+    "handeye_rotvec_rad": [
+      0.2,
+      -0.15,
+      0.3
+    ],
+    "handeye_translation_m": [
+      0.05,
+      0.02,
+      0.1
+    ],
+    "target_rotvec_rad": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "target_translation_m": [
+      0.6,
+      0.0,
+      0.3
+    ]
+  }
+}

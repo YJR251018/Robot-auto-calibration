@@ -1,0 +1,374 @@
+diff --git a/AGENTS.md b/AGENTS.md
+index 58074af1..bc759e7a 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -2,7 +2,7 @@
+ 
+ ## 当前状态与入口
+ 
+-M1、M2及三项扩展、W2已完成；W3/PnP尚未开始。读 README.md、docs/PROJECT_SPEC.md、plans/progress.json 和最近实际报告。历史任务在 plans/archive/，旧开发约定在 docs/history/；旧阶段描述不代表当前状态。
++M1/M2、W2—W5基础实验及W6/W7交付已完成，独立审查待执行。读README、docs/PROJECT_SPEC、plans/progress和最新周报告；历史材料不代表当前状态。
+ 
+ ## 数学与实验可信度
+ 
+@@ -26,6 +26,8 @@ M1、M2及三项扩展、W2已完成；W3/PnP尚未开始。读 README.md、docs
+ 
+ ## Git发布
+ 
++最新用户本轮明确要求“不自动提交或上传”：本轮W3—W7成果只保存本地，不执行git add/commit/push。以下整理发布授权仅为上一轮历史，不能沿用。
++
+ 2026-11-23用户明确授权本轮“整理、复查，无问题后上传Git”。本轮可提交并推送现有origin的当前功能分支；不强推、不自动合并main。此授权优先于历史任务中的“不提交/上传”。
+ 
+ - 发布前运行完整pytest、检查实验完整性、暂存差异与待发布文件。私人申报材料、论文全文、凭据、.venv和缓存不入库。
+diff --git a/README.md b/README.md
+index 0ce30c7b..e10f70ea 100644
+--- a/README.md
++++ b/README.md
+@@ -2,18 +2,18 @@
+ 
+ 广东工业大学机械专业本科生大创项目。先用 Python/OpenCV 研究 Eye-in-Hand 仿真，再研究采样、视野和标定精度。
+ 
+-当前已完成 **M1 基础闭环、M2 离线采样与独立留出评价、三项扩展、W2 投影与可见性**。下一阶段为 W3 像素噪声与 PnP，尚未实施。当前没有 GUI 或机器人硬件控制。
++当前已完成 **M1/M2、W2投影、W3合成像素与PnP、W4有限预算采样、W5基础消融及W6/W7再现性与学习交付**。先读 [周验收报告](reports/week_report_20261123_20261129.md) 和 [学习路径](docs/week_learning_path.md)。独立审查与高级扩展待继续；当前没有GUI或机器人硬件控制。
+ 
+ ## 从这里开始
+ 
+ | 入口 | 用途 |
+ | --- | --- |
+-| [本轮交付报告](reports/M2_tonight_completion_20261123.md) | 已实现范围、测试与结果限制 |
++| [本轮交付报告](reports/week_report_20261123_20261129.md) | W1—W7基础交付、测试与结果限制 |
+ | [文档导航](docs/README.md) | 坐标规范与本科生学习材料 |
+ | [实验索引](experiments/README.md) | 正式实验、复现与开发小实验的位置 |
+ | [报告索引](reports/README.md) | 开发、修复、核验和历史证据 |
+ | [周计划](plans/WEEK_PLAN_20261123.md) / [实际进度](plans/progress.json) | 后续任务与可续做位置 |
+-| [独立审查](reviews/second_review.md) | Claude 对 M1 修复的第二轮审查；M2/W2 待独立复审 |
++| [既有独立审查](reviews/second_review.md) / [W3—W5审查任务书](reports/W6_review_request_20261123.md) | Claude 对 M1 修复的第二轮审查；M2/W2及W3—W5独立审查尚待完成 |
+ 
+ ## 安装与运行
+ 
+@@ -34,15 +34,16 @@ $env:MPLCONFIGDIR="$PWD\.venv\matplotlib-cache"
+ 
+ ## 当前验证范围
+ 
+-- 上轮完整测试 226 项通过；整理后的实际复查结果见[整理与上传记录](reports/repository_cleanup_20261123.md)。
++- W6保存的完整及隔离源码测试均为257项通过；证据见[再现性报告](reports/W6_reproducibility_report_20261123.md)。这是2026-11-23保存的结果，最新续做核验另存新报告。
+ - M2 主实验与三个扩展合计 8640 次正式求解，W2 另有 60 次；全部成功并完成原始观测重放。各设置共享配对种子，重放不增加独立重复数。
+ - W2 有 3600 个几何候选，1941 个满足当前可见性规则。预测无错判的验证使用理想训练，不能外推到像素噪声或粗初值。
+-- 当前数据为理想位姿/合成二维投影点；没有真实角点检测、PnP、可达性、碰撞或实机精度验证。启发式收益和研究假设不等于创新性成果。
++- W3—W5共2460个正式评价试次，2130成功、330拒收；全部从保存观测重放，详见周验收报告。评价试次、内部求解调用和独立重复数不可混算。
++- 当前数据为理想位姿/合成二维投影点，已实现并运行PnP；没有真实图像角点检测、可达性、碰撞或实机精度验证。启发式收益和研究假设不等于创新性成果。
+ 
+ ## 目录
+ 
+ ```text
+-src/handeye/      数学、仿真、求解、采样、评价、投影
++src/handeye/      数学、仿真、求解、采样、评价、投影、PnP、顺序采样
+ tests/           自动测试
+ scripts/         实验运行与核验 CLI
+ configs/         冻结实验配置
+diff --git a/docs/PROJECT_SPEC.md b/docs/PROJECT_SPEC.md
+index 41cd86bd..5c50e681 100644
+--- a/docs/PROJECT_SPEC.md
++++ b/docs/PROJECT_SPEC.md
+@@ -49,3 +49,17 @@ CSV 的 trial_id 唯一且对应冻结计划；repeat 是独立重复编号；co
+ 可见性先检查所有规定点Z>1e-6m，再检查像素中心画面[0,width-1]×[0,height-1]及16pixel余量；端点包含。首要拒收原因依次为depth、outside_image、margin。不得将非法深度直接除法投影。
+ 
+ 测量端使用实际Q；预测端仅使用候选G、训练得到的X_hat/Y_hat，计算Q_hat=inverse(G X_hat)Y_hat。Y_hat取训练闭环旋转的极分解均值及平移均值；病态/不唯一旋转均值拒绝。训练筛可见协议属于几何验收，不能当作有限预算自主采样收益证据。
++
++## W3合成像素与W4顺序采样契约（2026-11-23）
++
++PnP接收z=0非共线板点米、像素pixel、已知相机和规则，输出T_C_T。IPPE的所有分支用同一观测LM精化；非正深度/非法输出剔除，按重投影二维欧氏RMSE选择，不用真值选解。不同位姿残差差≤0.01pixel拒为歧义，最佳RMSE>3pixel拒收；当前是工程阈值。
++
++W3固定N20，任一PnP拒收使该手眼试次失败；两方法共用PnP结果，帧拒收数与手眼失败数分别报告。所有零噪声检查先通过，才作像素噪声比较。合成像素不是相机图像检测。
++
++W4计划G与observer测量端分离，策略只在实际尝试ID后获知可见性/像素求解结果。初始化8次、不可见、PnP失败都计实际尝试；候选预测评分另记planning_evaluations。共同初始ID/候选/噪声/留出/预算一致，12/20/30是同一路径检查点。
++
++W4 trials中budget为总尝试上限，n_samples=accepted为实际有效样本数，attempts_used为实际尝试数；summary以budget分组，不按随机的accepted数量分组。误差条件于成功，成本同时报告全体和成功组，避免把初始化失败当作节省。
++
++预测端只用已采得到的X_hat/Y_hat与计划G。反馈停止条件为至少8有效样本、连续3次参数更新差<0.1°/1mm且平均已观测PnP残差<1pixel；它不保证真值误差。提前停止后的大预算使用当时数据，不免费追加挑结果。所有候选评分/观测/估计/停止事件保存jsonl。
++
++W5预测余量变体不改变实际测量余量；像素sigma变体共用基础噪声表按ID缩放。保持Q/像素不变、只协变G/X/Y的scene2用于不变性验证，不能记为独立视觉难度场景。多个设置和检查点不增加独立repeat数。
+diff --git a/docs/README.md b/docs/README.md
+index f6555416..b574c7a1 100644
+--- a/docs/README.md
++++ b/docs/README.md
+@@ -1,11 +1,12 @@
+ # 文档导航
+ 
+-当前完成M2与W2。建议按下面顺序阅读：
++当前完成M2/W2—W5基础实验及再现性/学习交付。先看 [本周学习路径](week_learning_path.md) 和 [周验收报告](../reports/week_report_20261123_20261129.md)，再按下面顺序阅读：
+ 
+ 1. [数学与数据规范](PROJECT_SPEC.md)：T_A_B、AX=XB、噪声、输出与信息边界。
+ 2. [M1学习指南](learning_guide.md)：基础仿真、OpenCV输入输出、误差与统计。
+ 3. [M2采样学习指南](M2_sampling_guide.md)：公平对照、独立留出和配对比较。
+ 4. [W2投影学习指南](W2_projection_guide.md)：针孔投影、边界规则、测量与预测可见性。
++5. [W3/W4学习指南](W3_W4_learning_guide.md)：PnP歧义、真实尝试预算与反馈停止。
+ 5. [基础变换使用](transforms_usage.md)、[基础知识](handeye_basics.md)、[坐标系说明](eye_in_hand_frames.md)。
+ 
+ 待验证研究方向见[研究假设](research_questions.md)，当前工作顺序以[周计划](../plans/WEEK_PLAN_20261123.md)和[实际进度](../plans/progress.json)为准。technical_roadmap.md、simulation_plan.md含早期方案，不能当作最新完成状态。
+diff --git a/experiments/README.md b/experiments/README.md
+index acc9895c..3a96d97c 100644
+--- a/experiments/README.md
++++ b/experiments/README.md
+@@ -1,5 +1,7 @@
+ # 实验索引
+ 
++本轮新增：W3_pixels_20261123（300评价/258成功/42拒收），W4_active_20261123（720评价/624成功/96初始化拒收），W5_margin0/margin48/scene2/pixel05_20261123（各360评价）。逐次失败和原始数据保留，全部已重放；开发smoke和smoke_b为独立进程复现，不增加正式重复数。参看reports/week_report_20261123_20261129.md。
++
+ 数据目录保持原路径。只在全新目录运行；不要编辑冻结CSV、NPZ、估计或哈希。每个文件夹的RESULTS.md和run_status.json记录实际状态。
+ 
+ | 目录 | 类型 | 记录状态/次数 |
+diff --git a/plans/README.md b/plans/README.md
+index 931f2bef..7327fbfd 100644
+--- a/plans/README.md
++++ b/plans/README.md
+@@ -1,9 +1,12 @@
+ # 任务与进度
+ 
++- [下一阶段计划](NEXT_PHASE_PLAN_20261124.md)：代码逻辑修复、只读GUI、粗初值研究和运行控制的依赖与验收。
++- [粗初始化协议草案](INIT_BIAS_PROTOCOL_DRAFT_20261124.md)：待实现、待冻结的新研究设计。
++
+ - [本周计划](WEEK_PLAN_20261123.md)：研究方向、依赖和验收门槛。
+ - [实际进度](progress.json)：已经验收的任务与下一条动作，以产物证据为准。
+ - [每日启动指令](DAILY_RUNBOOK.md)：包含W3/PnP等后续任务边界。
+ - [M2任务书](TONIGHT_M2_20261123.md)：已执行的任务定义；完成结果见reports。
+ - [M1历史任务书](archive/M1_TASK_20261118.md)：从原CONTINUE WORK.md原样归档。
+ 
+-当前完成W1/M2、H扩展和W2；W3—W7尚未验收。日期用于排定顺序，不代表任务已自动执行。
++当前W1—W7的基础交付已验收，高级扩展和Claude独立审查待执行；见progress和最新周报告。本轮成果只保存在本地，未提交/上传。日期用于排定顺序，不代表未来日期已自动运行。
+diff --git a/plans/WEEK_PLAN_20261123.md b/plans/WEEK_PLAN_20261123.md
+index 5299ae4e..8a81710d 100644
+--- a/plans/WEEK_PLAN_20261123.md
++++ b/plans/WEEK_PLAN_20261123.md
+@@ -1,5 +1,7 @@
+ # 本周科研开发计划：2026-11-23—2026-11-29
+ 
++**执行更新（2026-11-23）：W1—W7基础交付已按依赖完成，实际结果见[周报告](../reports/week_report_20261123_20261129.md)与[进度](progress.json)。下文保留制定时计划/快照，不应把旧状态当最新。独立审查和高级扩展尚待继续。本轮未提交或上传。**
++
+ 制定日期：2026-11-23，Asia/Shanghai。状态：**计划已制定，后续开发尚未执行**。
+ 
+ 本周目标：把已有 M1 位姿级仿真，推进为能够比较离线采样、视野筛选、像素观测和补采策略的可复现实验平台。优先产出经测试的模块、可复算数据和可信负结果。硬件控制、GUI、采购、论文投稿与远程发布不在本周范围。
+diff --git a/plans/progress.json b/plans/progress.json
+index 70358cd0..ae2161e5 100644
+--- a/plans/progress.json
++++ b/plans/progress.json
+@@ -3,13 +3,13 @@
+   "week": "2026-11-23/2026-11-29",
+   "timezone": "Asia/Shanghai",
+   "project_root": "D:\\Research\\Robot-auto-calibration",
+-  "updated_date": "2026-11-23",
+-  "current_scope": "M2_and_W2_complete",
++  "updated_date": "2026-11-24",
++  "current_scope": "week_basic_delivered",
+   "planning_complete": true,
+   "development_started": true,
+-  "current_task": "W3",
+-  "last_completed_checkpoint": "M2 A-G, H1-H3, H4/W2 accepted; 226 tests; 8700 formal solves and replays passed",
+-  "next_action": "Read W3 runbook, freeze pixel/PnP protocol, implement and validate noiseless PnP chain before noise",
++  "current_task": null,
++  "last_completed_checkpoint": "W1-W7 basic delivery accepted:257 tests in main and isolated source copy; all formal replays, preservation and links passed",
++  "next_action": "Fix R1 failed-trial semantics in pixel_verification with saved red/green regression; then R2 planning fault events and R3 active status counts. Follow plans/NEXT_PHASE_PLAN_20261124.md.",
+   "current_run_directory": null,
+   "baseline": {
+     "branch": "fix/m1-review-20261119",
+@@ -63,45 +63,66 @@
+       "id": "W3",
+       "planned_date": "2026-11-25",
+       "title": "Pixel observations and PnP calibration loop",
+-      "status": "not_started",
+-      "last_stage": null,
+-      "evidence": [],
++      "status": "done",
++      "last_stage": "accepted",
++      "evidence": [
++        "reports/W3_development_report_20261123.md",
++        "reports/W3_evidence_20261123/full.txt",
++        "reports/W3_evidence_20261123/formal_verification.json"
++      ],
+       "blockers": []
+     },
+     {
+       "id": "W4",
+       "planned_date": "2026-11-26",
+       "title": "Budgeted sequential sampling",
+-      "status": "not_started",
+-      "last_stage": null,
+-      "evidence": [],
++      "status": "done",
++      "last_stage": "accepted",
++      "evidence": [
++        "reports/W4_development_report_20261123.md",
++        "reports/W4_evidence_20261123/full.txt",
++        "reports/W4_evidence_20261123/formal_verification.json"
++      ],
+       "blockers": []
+     },
+     {
+       "id": "W5",
+       "planned_date": "2026-11-27",
+       "title": "Robustness and ablations",
+-      "status": "not_started",
+-      "last_stage": null,
+-      "evidence": [],
++      "status": "done",
++      "last_stage": "accepted_basic_scope",
++      "evidence": [
++        "reports/W5_development_report_20261123.md",
++        "reports/W5_evidence_20261123/audit.json"
++      ],
+       "blockers": []
+     },
+     {
+       "id": "W6",
+       "planned_date": "2026-11-28",
+       "title": "Reproduction and review preparation",
+-      "status": "not_started",
+-      "last_stage": null,
+-      "evidence": [],
++      "status": "done",
++      "last_stage": "accepted_basic_scope",
++      "evidence": [
++        "reports/W6_reproducibility_report_20261123.md",
++        "reports/W6_review_request_20261123.md",
++        "reports/W6_evidence_20261123/full.txt",
++        "reports/W6_evidence_20261123/isolated.txt",
++        "reports/W6_evidence_20261123/numeric_audit.json",
++        "reports/W6_evidence_20261123/final_validation.json"
++      ],
+       "blockers": []
+     },
+     {
+       "id": "W7",
+       "planned_date": "2026-11-29",
+       "title": "Weekly delivery and learning materials",
+-      "status": "not_started",
+-      "last_stage": null,
+-      "evidence": [],
++      "status": "done",
++      "last_stage": "accepted_basic_scope",
++      "evidence": [
++        "reports/week_report_20261123_20261129.md",
++        "docs/week_learning_path.md"
++      ],
+       "blockers": []
+     }
+   ],
+@@ -132,17 +153,88 @@
+       "id": "M2_H4",
+       "status": "done",
+       "evidence": "reports/W2_development_report_20261123.md"
++    },
++    {
++      "id": "RESUME_20261124",
++      "status": "done",
++      "scope": "Evidence refresh, README correction and internal initialization-bias protocol draft only",
++      "evidence": [
++        "reports/resume_20261124_report.md",
++        "reports/resume_20261124/manifest_check.json",
++        "reports/resume_20261124/pytest.xml",
++        "reports/resume_20261124/W3_replay.json",
++        "reports/resume_20261124/W4_replay.json",
++        "reports/resume_20261124/preservation.json",
++        "plans/INIT_BIAS_PROTOCOL_DRAFT_20261124.md"
++      ]
++    },
++    {
++      "id": "NEXT_PHASE_PLAN_20261124",
++      "status": "done",
++      "scope": "Developer logic triage with three reproduced gaps and staged GUI/research plan; production fixes not implemented",
++      "evidence": [
++        "plans/NEXT_PHASE_PLAN_20261124.md",
++        "reports/developer_logic_review_20261124.md",
++        "reports/logic_review_20261124/probes.txt",
++        "reports/logic_review_20261124/probes.xml"
++      ]
+     }
+   ],
+   "latest_validation": {
+-    "pytest_passed": 226,
++    "pytest_passed": 257,
+     "failed": 0,
+     "errors": 0,
+     "skipped": 0,
+-    "seconds": 17.11,
++    "seconds": 23.91,
+     "formal_m2_solves": 8640,
+     "formal_W2_solves": 60,
+     "formal_unrun": 0,
+-    "note": "Settings/replays not pooled as independent replicates"
++    "note": "Evaluation trials are not actual solver call count; failures retained, replays not additional independent samples",
++    "isolated_pytest_passed": 257,
++    "formal_W3_evaluation_trials": 300,
++    "formal_W4_evaluation_trials": 720,
++    "formal_W5_evaluation_trials": 1440,
++    "formal_new_evaluation_failures": 330,
++    "formal_new_evaluation_successes": 2130,
++    "isolated_seconds": 23.12,
++    "final_audit": "reports/W6_evidence_20261123/final_validation.json",
++    "head_unchanged": true,
++    "index_unchanged": true,
++    "no_commit_or_push": true
++  },
++  "unimplemented_extensions": [
++    "Independent Claude review",
++    "Rough initialization bias",
++    "Genuinely different distance/tilt distributions",
++    "Distortion/occlusion/real corner detection",
++    "Robot reachability/collision/hardware"
++  ],
++  "resume_validation": {
++    "date": "2026-11-24",
++    "pytest_passed": 257,
++    "seconds": 26.55,
++    "W3_replay": "PASS",
++    "W4_replay": "PASS",
++    "manifest_files_matched": 178,
++    "protected_files_unchanged": 16828,
++    "independent_code_review": "pending",
++    "new_formal_experiments": 0
++  },
++  "next_phase": {
++    "plan": "plans/NEXT_PHASE_PLAN_20261124.md",
++    "stages": {
++      "A_logic_fixes": "pending_three_confirmed_gaps",
++      "B_read_only_gui": "planned",
++      "C_initial_bias_smoke": "planned",
++      "D_formal_experiment": "not_frozen",
++      "E_gui_runner": "planned"
++    },
++    "review_type": "developer_self_review",
++    "confirmed_open_findings": [
++      "R1",
++      "R2",
++      "R3"
++    ],
++    "independent_review": "pending"
+   }
+-}
+\ No newline at end of file
++}
+diff --git a/reports/README.md b/reports/README.md
+index 769c6ae8..7a488f27 100644
+--- a/reports/README.md
++++ b/reports/README.md
+@@ -2,6 +2,10 @@
+ 
+ ## 当前交付
+ 
++- [本周基础交付总报告](week_report_20261123_20261129.md)
++- [W3像素/PnP](W3_development_report_20261123.md)、[W4顺序采样](W4_development_report_20261123.md)、[W5消融](W5_development_report_20261123.md)
++- [W6复现核验](W6_reproducibility_report_20261123.md)、[待独立审查任务](W6_review_request_20261123.md)
++
+ - [M2及余量任务总报告](M2_tonight_completion_20261123.md)
+ - [M2开发报告](M2_development_report_20261123.md)与[三项扩展](M2_extensions_20261123.md)
+ - [W2投影验收](W2_development_report_20261123.md)
+diff --git a/src/README.md b/src/README.md
+index 835c762f..006d9e49 100644
+--- a/src/README.md
++++ b/src/README.md
+@@ -12,4 +12,4 @@
+ | camera | 针孔投影、可见性和训练估计接口 |
+ | projection_experiment、projection_verification | W2几何实验及核验 |
+ 
+-运行入口在 ../scripts/，测试在 ../tests/。目前没有PnP、真实角点检测或机器人控制。
++新增pnp、pixel_experiments/pixel_verification用于合成像素与PnP闭环；active_sampling、active_experiments/active_verification用于有限预算顺序采样。运行入口在scripts，测试在tests；真实角点检测与机器人控制尚未实现。

@@ -1,0 +1,19 @@
+{
+  "status": "failed",
+  "planned": 4,
+  "completed": 0,
+  "failure_stage": "planning",
+  "current": {
+    "repeat": 0,
+    "strategy": "random",
+    "attempts_used": 8,
+    "next_attempt": 9,
+    "candidate_id": null,
+    "path_file": "paths/random_000.jsonl"
+  },
+  "current_trial": null,
+  "failed_trial": null,
+  "post_commit_error": null,
+  "persistence_errors": [],
+  "message": "challenge planning/0/RuntimeError"
+}

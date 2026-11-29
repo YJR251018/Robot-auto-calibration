@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="3" skipped="0" tests="3" time="8.787" timestamp="2026-11-24T21:29:51.457988+08:00" hostname="Legion-Y7000p"><testcase classname="reports.logic_review_20261124.test_review_probes" name="test_planning_exception_records_failed_decision" time="0.073"><failure message="AssertionError: Eight completed attempts survive, but failed planning event is absent&#10;assert 8 == 9&#10; +  where 8 = len([{'attempt': 1, 'candidate_id': 0, 'decision': 'common_initialization', 'scores': [], ...}, {'attempt': 2, 'candidate_...n', 'scores': [], ...}, {'attempt': 6, 'candidate_id': 5, 'decision': 'common_initialization', 'scores': [], ...}, ...])">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000002007E1937D0&gt;
+
+    def test_planning_exception_records_failed_decision(monkeypatch):
+        data = generate_dataset(35, seed=12)
+        saved = []
+        def observer(i):
+            return dict(status='ok', q=data.t_c_t[i].tolist(), rmse_px=0., reason='')
+        def fail(*args, **kwargs):
+            raise RuntimeError('injected planning error')
+        monkeypatch.setattr(active_sampling, 'choose_next', fail)
+        with pytest.raises(RuntimeError, match='injected planning error'):
+            active_sampling.run_active_path(data.t_b_g, observer, strategy='random', seed=1,
+                                            camera=Camera(), on_event=saved.append)
+&gt;       assert len(saved) == 9, 'Eight completed attempts survive, but failed planning event is absent'
+E       AssertionError: Eight completed attempts survive, but failed planning event is absent
+E       assert 8 == 9
+E        +  where 8 = len([{'attempt': 1, 'candidate_id': 0, 'decision': 'common_initialization', 'scores': [], ...}, {'attempt': 2, 'candidate_...n', 'scores': [], ...}, {'attempt': 6, 'candidate_id': 5, 'decision': 'common_initialization', 'scores': [], ...}, ...])
+
+reports\logic_review_20261124\test_review_probes.py:47: AssertionError</failure></testcase><testcase classname="reports.logic_review_20261124.test_review_probes" name="test_active_verifier_rejects_inconsistent_status" time="6.357"><failure message="Failed: DID NOT RAISE ValueError">tmp_path = WindowsPath('D:/Research/Robot-auto-calibration/.venv/logic_review_20261124/test_active_verifier_rejects_i0')
+
+    def test_active_verifier_rejects_inconsistent_status(tmp_path):
+        folder = tmp_path / 'active'
+        shutil.copytree(ROOT / 'experiments/W4_active_smoke_20261123', folder)
+        status = json.loads((folder / 'run_status.json').read_text(encoding='utf-8'))
+        status.update(planned=999999, success=999999, trajectories=999999)
+        save(folder / 'run_status.json', status)
+        refresh_hashes(folder)
+&gt;       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE ValueError
+
+reports\logic_review_20261124\test_review_probes.py:57: Failed</failure></testcase><testcase classname="reports.logic_review_20261124.test_review_probes" name="test_pixel_verifier_rejects_fabricated_failed_trial" time="1.499"><failure message="Failed: DID NOT RAISE ValueError">tmp_path = WindowsPath('D:/Research/Robot-auto-calibration/.venv/logic_review_20261124/test_pixel_verifier_rejects_fa0')
+
+    def test_pixel_verifier_rejects_fabricated_failed_trial(tmp_path):
+        folder = tmp_path / 'pixels'
+        shutil.copytree(ROOT / 'experiments/W3_pixels_smoke_20261123', folder)
+        path = folder / 'trials.csv'
+        with path.open(encoding='utf-8', newline='') as f:
+            rows = list(csv.DictReader(f))
+        row = next(r for r in rows if r['status'] == 'ok')
+        row.update(status='error', failure_stage='solve', message='fabricated solver rejection', estimate_file='')
+        row.update({key: '' for key in METRICS})
+        with path.open('w', encoding='utf-8', newline='') as f:
+            writer = csv.DictWriter(f, fieldnames=list(rows[0]))
+            writer.writeheader()
+            writer.writerows(rows)
+        summary = summarize(rows)
+        for entry in summary:
+            entry['pixel_sigma'] = float(entry['condition'][5:])
+        save(folder / 'summary.json', summary)
+        status = json.loads((folder / 'run_status.json').read_text(encoding='utf-8'))
+        status['success'] -= 1
+        status['failed'] += 1
+        save(folder / 'run_status.json', status)
+        refresh_hashes(folder)
+&gt;       with pytest.raises(ValueError):
+E       Failed: DID NOT RAISE ValueError
+
+reports\logic_review_20261124\test_review_probes.py:83: Failed</failure></testcase></testsuite></testsuites>

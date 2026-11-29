@@ -1,0 +1,80 @@
+{
+  "scope": "trusted_baseline",
+  "stages": {
+    "1": {
+      "status": "done",
+      "evidence": [
+        "baseline.xml",
+        "protected_before.json",
+        "../../plans/TRUSTED_BASELINE_PROTOCOL_20261126.md"
+      ],
+      "tests": "302 passed,65.67s"
+    },
+    "2": {
+      "status": "done",
+      "evidence": [
+        "red.xml",
+        "r3_green.xml"
+      ],
+      "tests": "5 passed; 3 original missing-counter failures reproduced"
+    },
+    "3": {
+      "status": "done",
+      "evidence": [
+        "red.xml",
+        "persistence_green.xml",
+        "audit_green.xml"
+      ],
+      "result": "Confirmed mid-evaluation loss and missing current trial; commit boundary and post-commit/summary/partial-write tests pass."
+    },
+    "4": {
+      "status": "done",
+      "evidence": [
+        "audit_green.xml",
+        "W4_active_audit.json",
+        "W5_margin0_audit.json",
+        "W5_margin48_audit.json",
+        "W5_scene2_audit.json",
+        "W5_pixel05_audit.json"
+      ],
+      "result": "Independent counts/prefixes/statistics/homogeneous metrics; shared calibration disclosed."
+    },
+    "5": {
+      "status": "done",
+      "evidence": [
+        "math.xml",
+        "full_final.xml"
+      ],
+      "result": "130 focused cases passed; added frozen near-axis/good-axis cases covered by full 327 pass."
+    },
+    "6": {
+      "status": "done",
+      "evidence": [
+        "challenges_final.txt",
+        "sigma0.1_audit.json",
+        "sigma0.3_audit.json",
+        "sigma0.5_audit.json"
+      ],
+      "result": "26 subprocess faults +19 isolated corruptions +1 valid control PASS;144 rows/24 paths."
+    },
+    "7": {
+      "status": "done",
+      "evidence": [
+        "full_final.xml",
+        "cross_process_comparison.json",
+        "final_validation.json"
+      ],
+      "result": "327 full tests;2160 legacy rows;144 smoke rows;paired arrays and independent process comparison PASS"
+    },
+    "8": {
+      "status": "done",
+      "evidence": [
+        "README.md",
+        "final_validation.json",
+        "source_manifest.json",
+        "commands.json"
+      ],
+      "result": "Standard developer delivery; independent code review pending"
+    }
+  }
+}
